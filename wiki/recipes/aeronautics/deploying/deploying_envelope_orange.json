@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:orange_wool"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "results": [
+    {
+      "id": "aeronautics:orange_envelope",
+      "count": 3
+    }
+  ],
+  "type": "create:deploying"
+}

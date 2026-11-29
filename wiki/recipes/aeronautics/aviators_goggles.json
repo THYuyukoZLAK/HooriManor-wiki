@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "aeronautics:aviators_goggles",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "item": "create:goggles"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

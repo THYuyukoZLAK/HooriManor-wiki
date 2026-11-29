@@ -1,0 +1,14 @@
+{
+  "base_fluid": {
+    "id": "irons_spellbooks:evasion_elixir",
+    "amount": 500
+  },
+  "input": {
+    "item": "minecraft:obsidian"
+  },
+  "results": [],
+  "byproduct": {
+    "id": "minecraft:crying_obsidian"
+  },
+  "type": "irons_spellbooks:alchemist_cauldron_brew"
+}

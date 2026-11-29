@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:bricks"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:brick_wall",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

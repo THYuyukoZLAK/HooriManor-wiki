@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "tag": "railways:palettes/dye_groups/trapdoor"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "railways:paint",
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "brown"
+        }
+      },
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:brown_locometal_trapdoor"
+    }
+  ],
+  "type": "create:mixing"
+}

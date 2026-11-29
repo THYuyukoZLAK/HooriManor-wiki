@@ -1,0 +1,21 @@
+{
+  "key": {
+    "H": {
+      "item": "minecraft:hay_block"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    " R ",
+    "RHR",
+    " R "
+  ],
+  "result": {
+    "id": "minecraft:target",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

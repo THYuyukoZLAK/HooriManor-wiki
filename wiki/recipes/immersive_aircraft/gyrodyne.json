@@ -1,0 +1,24 @@
+{
+  "key": {
+    "S": {
+      "item": "immersive_aircraft:sail"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "P": {
+      "item": "immersive_aircraft:propeller"
+    }
+  },
+  "pattern": [
+    " S ",
+    "HPH",
+    " S "
+  ],
+  "result": {
+    "id": "immersive_aircraft:gyrodyne",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

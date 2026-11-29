@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:yellow_cushion",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "item": "minecraft:yellow_wool"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

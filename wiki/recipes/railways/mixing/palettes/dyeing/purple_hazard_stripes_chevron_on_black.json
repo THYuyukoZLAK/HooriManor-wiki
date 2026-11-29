@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "tag": "railways:palettes/dye_groups/hazard_stripes_chevron_black"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "railways:paint",
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "purple"
+        }
+      },
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:purple_hazard_stripes_chevron_on_black"
+    }
+  ],
+  "type": "create:mixing"
+}

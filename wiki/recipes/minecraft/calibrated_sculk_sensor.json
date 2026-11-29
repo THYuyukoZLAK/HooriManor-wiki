@@ -1,0 +1,20 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:gems/amethyst"
+    },
+    "X": {
+      "item": "minecraft:sculk_sensor"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#X#"
+  ],
+  "result": {
+    "id": "minecraft:calibrated_sculk_sensor",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

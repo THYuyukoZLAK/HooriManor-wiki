@@ -1,0 +1,27 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:slime_ball"
+    },
+    "R": {
+      "item": "minecraft:brick"
+    },
+    "N": {
+      "item": "minecraft:gold_ingot"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    }
+  },
+  "pattern": [
+    "CNC",
+    "NEN",
+    "RRR"
+  ],
+  "result": {
+    "id": "immersive_aircraft:eco_engine",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

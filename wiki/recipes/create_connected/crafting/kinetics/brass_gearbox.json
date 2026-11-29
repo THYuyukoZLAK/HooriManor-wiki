@@ -1,0 +1,21 @@
+{
+  "key": {
+    "c": {
+      "item": "create:cogwheel"
+    },
+    "s": {
+      "item": "create:rotation_speed_controller"
+    }
+  },
+  "pattern": [
+    " c ",
+    "csc",
+    " c "
+  ],
+  "result": {
+    "id": "create_connected:brass_gearbox",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

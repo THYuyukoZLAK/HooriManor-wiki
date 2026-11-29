@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "createdieselgenerators:chip_wood_stairs"
+    }
+  ],
+  "results": [
+    {
+      "id": "createdieselgenerators:wood_chip"
+    },
+    {
+      "id": "createdieselgenerators:wood_chip",
+      "chance": 0.5
+    }
+  ],
+  "type": "create:crushing"
+}

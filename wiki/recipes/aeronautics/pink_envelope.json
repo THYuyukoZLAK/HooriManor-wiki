@@ -1,0 +1,21 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "W": {
+      "item": "minecraft:pink_wool"
+    }
+  },
+  "pattern": [
+    "WS",
+    "SW"
+  ],
+  "result": {
+    "id": "aeronautics:pink_envelope",
+    "count": 4
+  },
+  "group": "aeronautics:envelope",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

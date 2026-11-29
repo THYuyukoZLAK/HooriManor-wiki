@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:end_stone_bricks"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:end_stone_brick_stairs",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

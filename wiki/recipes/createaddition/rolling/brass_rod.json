@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:brass_rod",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

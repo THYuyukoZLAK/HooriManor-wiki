@@ -1,0 +1,63 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_mangrove_wide"
+          },
+          {
+            "item": "railways:track_mangrove"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_mangrove_wide"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_mangrove_wide"
+        },
+        {
+          "item": "minecraft:mangrove_slab"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_mangrove_wide"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_mangrove_wide"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_mangrove_wide"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_mangrove_wide"
+    }
+  ],
+  "ingredient": {
+    "item": "railways:track_mangrove"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_mangrove_wide"
+  },
+  "type": "create:sequenced_assembly"
+}

@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/copper"
+    },
+    {
+      "tag": "c:ingots/zinc"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:brass_ingot",
+      "count": 2
+    }
+  ],
+  "heat_requirement": "heated",
+  "type": "create:mixing"
+}

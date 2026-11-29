@@ -1,0 +1,27 @@
+{
+  "key": {
+    "C": {
+      "item": "createaddition:connector"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "S": {
+      "tag": "c:stones"
+    }
+  },
+  "pattern": [
+    " R ",
+    "CEC",
+    "SSS"
+  ],
+  "result": {
+    "id": "createaddition:redstone_relay",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

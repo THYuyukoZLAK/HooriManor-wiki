@@ -1,0 +1,76 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_spruce"
+          },
+          {
+            "item": "minecraft:spruce_slab"
+          }
+        ],
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_spruce"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_spruce"
+        },
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_spruce"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_spruce"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_spruce"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_spruce"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:spruce_slab"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_spruce"
+  },
+  "type": "create:sequenced_assembly"
+}

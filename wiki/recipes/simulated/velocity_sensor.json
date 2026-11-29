@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "item": "create:andesite_casing"
+    },
+    "B": {
+      "item": "minecraft:barrel"
+    },
+    "P": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    "P",
+    "B",
+    "A"
+  ],
+  "result": {
+    "id": "simulated:velocity_sensor",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

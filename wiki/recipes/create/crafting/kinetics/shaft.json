@@ -1,0 +1,17 @@
+{
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "result": {
+    "id": "create:shaft",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

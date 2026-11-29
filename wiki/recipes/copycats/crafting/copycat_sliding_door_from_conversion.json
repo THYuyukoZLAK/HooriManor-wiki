@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_sliding_door",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "copycats:copycat_folding_door"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

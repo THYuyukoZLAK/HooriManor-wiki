@@ -1,0 +1,68 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_ender_narrow"
+          },
+          {
+            "item": "minecraft:end_stone_brick_slab"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_ender_narrow"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_ender_narrow"
+        },
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_ender_narrow"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_ender_narrow"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_ender_narrow"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_ender_narrow"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:end_stone_brick_slab"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_ender_narrow"
+  },
+  "type": "create:sequenced_assembly"
+}

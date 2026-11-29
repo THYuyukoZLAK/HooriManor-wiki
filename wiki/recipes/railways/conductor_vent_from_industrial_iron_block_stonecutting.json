@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "create:industrial_iron_block"
+  },
+  "result": {
+    "id": "railways:conductor_vent",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

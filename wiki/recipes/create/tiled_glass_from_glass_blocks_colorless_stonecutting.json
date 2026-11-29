@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:glass_blocks/colorless"
+  },
+  "result": {
+    "id": "create:tiled_glass",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

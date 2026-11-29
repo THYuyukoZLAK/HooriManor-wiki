@@ -1,0 +1,27 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "E": {
+      "item": "irons_spellbooks:arcane_essence"
+    },
+    "F": {
+      "item": "irons_spellbooks:cinder_essence"
+    },
+    "C": {
+      "item": "minecraft:cauldron"
+    }
+  },
+  "pattern": [
+    "I I",
+    "ICI",
+    "EFE"
+  ],
+  "result": {
+    "id": "irons_spellbooks:alchemist_cauldron",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:red_locometal_trapdoor",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_trapdoors"
+    },
+    {
+      "item": "railways:red_riveted_locometal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

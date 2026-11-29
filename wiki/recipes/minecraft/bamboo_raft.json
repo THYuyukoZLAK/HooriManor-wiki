@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:bamboo_planks"
+    }
+  },
+  "pattern": [
+    "# #",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:bamboo_raft",
+    "count": 1
+  },
+  "group": "boat",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

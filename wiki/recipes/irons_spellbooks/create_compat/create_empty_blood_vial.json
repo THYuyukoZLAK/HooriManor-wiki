@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:blood_vial"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "irons_spellbooks:blood",
+      "amount": 250
+    }
+  ],
+  "type": "create:emptying"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "item": "minecraft:flint"
+    },
+    "Y": {
+      "item": "minecraft:feather"
+    }
+  },
+  "pattern": [
+    "X",
+    "#",
+    "Y"
+  ],
+  "result": {
+    "id": "minecraft:arrow",
+    "count": 4
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

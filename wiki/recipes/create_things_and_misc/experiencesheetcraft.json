@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:experience_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:experience_sheet"
+    }
+  ],
+  "type": "create:pressing"
+}

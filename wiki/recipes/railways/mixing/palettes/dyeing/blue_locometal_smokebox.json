@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "tag": "railways:palettes/dye_groups/smokebox"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "railways:paint",
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "blue"
+        }
+      },
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:blue_locometal_smokebox"
+    }
+  ],
+  "type": "create:mixing"
+}

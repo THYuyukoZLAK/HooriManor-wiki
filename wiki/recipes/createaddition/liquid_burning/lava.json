@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "tag": "minecraft:lava",
+      "amount": 1000
+    }
+  ],
+  "results": [],
+  "burn_time": 20000,
+  "type": "createaddition:liquid_burning"
+}

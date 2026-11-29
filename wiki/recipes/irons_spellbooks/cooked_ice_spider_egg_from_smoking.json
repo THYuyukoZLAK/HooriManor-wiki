@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "irons_spellbooks:cooked_ice_spider_egg",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100,
+  "category": "food",
+  "ingredient": {
+    "item": "irons_spellbooks:prepared_ice_spider_egg"
+  },
+  "type": "minecraft:smoking"
+}

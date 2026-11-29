@@ -1,0 +1,24 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:cobblestone"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "W": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    " S ",
+    "CWC",
+    "CCC"
+  ],
+  "result": {
+    "id": "create:redstone_contact",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

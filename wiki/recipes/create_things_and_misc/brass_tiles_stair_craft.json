@@ -1,0 +1,18 @@
+{
+  "key": {
+    "a": {
+      "item": "create_things_and_misc:brass_tiles"
+    }
+  },
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "result": {
+    "id": "create_things_and_misc:brass_tiles_stair",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

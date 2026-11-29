@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "tag": "railways:palettes/dye_groups/riveted"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "railways:paint",
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "orange"
+        }
+      },
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:orange_riveted_locometal"
+    }
+  ],
+  "type": "create:mixing"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:cherry_planks"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:cherry_pressure_plate",
+    "count": 1
+  },
+  "group": "wooden_pressure_plate",
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

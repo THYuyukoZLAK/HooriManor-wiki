@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "tag": "railways:palettes/dye_groups/iron_wrapped_slashed"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "railways:paint",
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "gray"
+        }
+      },
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:gray_iron_wrapped_locometal"
+    }
+  ],
+  "type": "create:mixing"
+}

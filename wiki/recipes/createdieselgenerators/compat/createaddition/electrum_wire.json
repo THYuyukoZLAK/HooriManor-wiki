@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/electrum"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_wire"
+    }
+  ],
+  "type": "createdieselgenerators:wire_cutting"
+}

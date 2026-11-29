@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/crimsite"
+  },
+  "result": {
+    "id": "create:cut_crimsite_stairs",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

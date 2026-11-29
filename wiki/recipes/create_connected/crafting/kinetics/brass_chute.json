@@ -1,0 +1,21 @@
+{
+  "key": {
+    "I": {
+      "item": "create:brass_ingot"
+    },
+    "S": {
+      "item": "create:brass_sheet"
+    }
+  },
+  "pattern": [
+    "S",
+    "I",
+    "S"
+  ],
+  "result": {
+    "id": "create_connected:brass_chute",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

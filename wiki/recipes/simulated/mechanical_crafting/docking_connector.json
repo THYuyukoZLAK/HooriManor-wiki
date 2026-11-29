@@ -1,0 +1,35 @@
+{
+  "key": {
+    "A": {
+      "item": "create:brass_casing"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "create:chute"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "ICI",
+    " C ",
+    "PAP",
+    "BEB"
+  ],
+  "result": {
+    "id": "simulated:docking_connector",
+    "count": 2
+  },
+  "category": "misc",
+  "accept_mirrored": true,
+  "type": "create:mechanical_crafting"
+}

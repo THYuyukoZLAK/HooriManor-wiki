@@ -1,0 +1,76 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "create:incomplete_track"
+          },
+          {
+            "tag": "create:sleepers"
+          }
+        ],
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_track"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "create:incomplete_track"
+        },
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_track"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "create:incomplete_track"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_track"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:track"
+    }
+  ],
+  "ingredient": {
+    "tag": "create:sleepers"
+  },
+  "transitional_item": {
+    "id": "create:incomplete_track"
+  },
+  "type": "create:sequenced_assembly"
+}

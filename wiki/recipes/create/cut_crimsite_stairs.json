@@ -1,0 +1,19 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_crimsite"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_crimsite_stairs",
+    "count": 4
+  },
+  "group": "cut_crimsite_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "s": {
+      "tag": "copycats:copycat_board"
+    }
+  },
+  "pattern": [
+    "s s",
+    " s "
+  ],
+  "result": {
+    "id": "copycats:copycat_catwalk",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

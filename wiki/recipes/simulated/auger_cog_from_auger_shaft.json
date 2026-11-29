@@ -1,0 +1,14 @@
+{
+  "group": "simulated:auger_swap",
+  "category": "misc",
+  "result": {
+    "id": "simulated:auger_cog",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "simulated:auger_shaft"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

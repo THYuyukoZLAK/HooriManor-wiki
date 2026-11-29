@@ -1,0 +1,19 @@
+{
+  "key": {
+    "B": {
+      "tag": "c:barrels/wooden"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "SBS"
+  ],
+  "result": {
+    "id": "createdieselgenerators:oil_barrel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

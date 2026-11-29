@@ -1,0 +1,27 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "minecraft:water",
+      "components": {},
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:fermented_spider_eye"
+    },
+    {
+      "id": "createdieselgenerators:ethanol",
+      "amount": 100
+    }
+  ],
+  "processing_time": 200,
+  "type": "createdieselgenerators:basin_fermenting"
+}

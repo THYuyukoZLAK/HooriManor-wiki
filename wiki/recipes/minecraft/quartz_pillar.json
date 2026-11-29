@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:quartz_block"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "minecraft:quartz_pillar",
+    "count": 2
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

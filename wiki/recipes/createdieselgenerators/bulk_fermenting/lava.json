@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:cobblestones"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:lava",
+      "amount": 50
+    }
+  ],
+  "processing_time": 900,
+  "heat_requirement": "heated",
+  "type": "createdieselgenerators:bulk_fermenting"
+}

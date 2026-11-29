@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_iron_door",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:iron_door"
+    },
+    {
+      "item": "create:zinc_ingot"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

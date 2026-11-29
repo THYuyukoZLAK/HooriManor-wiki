@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:dark_oak_planks"
+    },
+    "X": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "result": {
+    "id": "minecraft:dark_oak_sign",
+    "count": 3
+  },
+  "group": "wooden_sign",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,27 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:dyes/light_gray"
+    },
+    {
+      "tag": "railways:binding_agents"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:paint",
+      "amount": 1000,
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "light_gray"
+        }
+      }
+    }
+  ],
+  "type": "create:mixing"
+}

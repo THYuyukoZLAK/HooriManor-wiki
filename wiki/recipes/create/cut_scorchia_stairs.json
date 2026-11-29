@@ -1,0 +1,19 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_scorchia"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_scorchia_stairs",
+    "count": 4
+  },
+  "group": "cut_scorchia_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

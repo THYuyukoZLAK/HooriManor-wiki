@@ -1,0 +1,36 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "fluids": "railways:paint",
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "cyan"
+        }
+      },
+      "amount": 125
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "railways:paint",
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "white"
+        }
+      },
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:paint",
+      "amount": 250,
+      "components": {
+        "minecraft:custom_data": {
+          "Color": "turquoise"
+        }
+      }
+    }
+  ],
+  "type": "create:mixing"
+}

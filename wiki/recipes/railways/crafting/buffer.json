@@ -1,0 +1,24 @@
+{
+  "key": {
+    "#": {
+      "item": "create:industrial_iron_block"
+    },
+    "=": {
+      "item": "create:metal_girder"
+    },
+    ">": {
+      "tag": "railways:wooden_headstocks"
+    }
+  },
+  "pattern": [
+    ">>>",
+    "===",
+    "# #"
+  ],
+  "result": {
+    "id": "railways:buffer",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,27 @@
+{
+  "key": {
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "F": {
+      "tag": "minecraft:fences"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "T": {
+      "item": "create:electron_tube"
+    }
+  },
+  "pattern": [
+    " S ",
+    "FCT",
+    " S "
+  ],
+  "result": {
+    "id": "railways:semaphore",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

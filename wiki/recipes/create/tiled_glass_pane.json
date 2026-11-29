@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "create:tiled_glass"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "create:tiled_glass_pane",
+    "count": 16
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

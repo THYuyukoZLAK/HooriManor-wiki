@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:red_sandstone_slab"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "minecraft:chiseled_red_sandstone",
+    "count": 1
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

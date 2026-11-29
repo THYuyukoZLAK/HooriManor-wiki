@@ -1,0 +1,21 @@
+{
+  "key": {
+    "F": {
+      "item": "minecraft:pufferfish"
+    },
+    "R": {
+      "item": "irons_spellbooks:blank_rune"
+    }
+  },
+  "pattern": [
+    "FFF",
+    "FRF",
+    "FFF"
+  ],
+  "result": {
+    "id": "irons_spellbooks:protection_rune",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

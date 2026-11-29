@@ -1,0 +1,19 @@
+{
+  "key": {
+    "B": {
+      "item": "create:copper_sheet"
+    },
+    "C": {
+      "tag": "c:barrels/wooden"
+    }
+  },
+  "pattern": [
+    "BCB"
+  ],
+  "result": {
+    "id": "create_connected:fluid_vessel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

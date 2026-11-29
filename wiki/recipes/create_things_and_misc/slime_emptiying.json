@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "create_things_and_misc:slime_bucket"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bucket"
+    },
+    {
+      "id": "create_things_and_misc:slime",
+      "amount": 1000
+    }
+  ],
+  "type": "create:emptying"
+}

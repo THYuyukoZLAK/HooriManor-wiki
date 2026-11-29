@@ -1,0 +1,19 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:kelp_floor_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:wheat"
+    },
+    "X": {
+      "item": "minecraft:cocoa_beans"
+    }
+  },
+  "pattern": [
+    "#X#"
+  ],
+  "result": {
+    "id": "minecraft:cookie",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

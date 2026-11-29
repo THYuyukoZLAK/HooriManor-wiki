@@ -1,0 +1,21 @@
+{
+  "key": {
+    "D": {
+      "item": "minecraft:polished_deepslate"
+    },
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    }
+  },
+  "pattern": [
+    "DDD",
+    " O ",
+    "OOO"
+  ],
+  "result": {
+    "id": "irons_spellbooks:scroll_forge",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

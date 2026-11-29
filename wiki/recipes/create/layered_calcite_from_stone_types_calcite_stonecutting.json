@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/calcite"
+  },
+  "result": {
+    "id": "create:layered_calcite",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

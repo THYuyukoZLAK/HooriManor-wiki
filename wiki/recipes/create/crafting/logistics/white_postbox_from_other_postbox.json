@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "create:white_postbox",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/white"
+    },
+    {
+      "tag": "create:postboxes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

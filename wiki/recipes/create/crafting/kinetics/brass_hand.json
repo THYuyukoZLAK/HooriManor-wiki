@@ -1,0 +1,21 @@
+{
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    }
+  },
+  "pattern": [
+    " A ",
+    "BBB",
+    " B "
+  ],
+  "result": {
+    "id": "create:brass_hand",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:kinetic_battery",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:kinetic_battery"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

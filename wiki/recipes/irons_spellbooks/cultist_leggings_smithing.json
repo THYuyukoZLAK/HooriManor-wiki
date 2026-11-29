@@ -1,0 +1,16 @@
+{
+  "template": {
+    "item": "irons_spellbooks:blood_rune"
+  },
+  "base": {
+    "tag": "irons_spellbooks:wizard_base_leggings"
+  },
+  "addition": {
+    "item": "irons_spellbooks:arcane_essence"
+  },
+  "result": {
+    "id": "irons_spellbooks:cultist_leggings",
+    "count": 1
+  },
+  "type": "minecraft:smithing_transform"
+}

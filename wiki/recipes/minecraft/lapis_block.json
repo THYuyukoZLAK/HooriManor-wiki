@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:lapis_lazuli"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:lapis_block",
+    "count": 1
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

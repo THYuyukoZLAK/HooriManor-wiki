@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:wandering_magician_leggings",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:leather_leggings"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

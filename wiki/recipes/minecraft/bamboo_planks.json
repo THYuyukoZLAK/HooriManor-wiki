@@ -1,0 +1,14 @@
+{
+  "group": "planks",
+  "category": "building",
+  "result": {
+    "id": "minecraft:bamboo_planks",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:bamboo_blocks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

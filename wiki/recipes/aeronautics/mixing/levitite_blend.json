@@ -1,0 +1,35 @@
+{
+  "ingredients": [
+    {
+      "item": "aeronautics:end_stone_powder"
+    },
+    {
+      "item": "aeronautics:end_stone_powder"
+    },
+    {
+      "item": "aeronautics:end_stone_powder"
+    },
+    {
+      "item": "aeronautics:end_stone_powder"
+    },
+    {
+      "item": "create:zinc_nugget"
+    },
+    {
+      "item": "create:zinc_nugget"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:water",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "id": "aeronautics:levitite_blend",
+      "amount": 500
+    }
+  ],
+  "heat_requirement": "heated",
+  "type": "create:mixing"
+}

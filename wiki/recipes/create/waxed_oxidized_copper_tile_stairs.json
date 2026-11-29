@@ -1,0 +1,18 @@
+{
+  "key": {
+    "X": {
+      "item": "create:waxed_oxidized_copper_tiles"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "id": "create:waxed_oxidized_copper_tile_stairs",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

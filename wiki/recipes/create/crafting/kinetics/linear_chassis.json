@@ -1,0 +1,21 @@
+{
+  "key": {
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "P": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    " P ",
+    "LLL",
+    " P "
+  ],
+  "result": {
+    "id": "create:linear_chassis",
+    "count": 3
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

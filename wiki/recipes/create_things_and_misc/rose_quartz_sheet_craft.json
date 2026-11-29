@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "create:polished_rose_quartz"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:rose_quartz_sheet"
+    }
+  ],
+  "type": "create:pressing"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/asurine"
+  },
+  "result": {
+    "id": "create:cut_asurine_brick_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

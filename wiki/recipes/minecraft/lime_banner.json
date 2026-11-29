@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:lime_wool"
+    },
+    "|": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " | "
+  ],
+  "result": {
+    "id": "minecraft:lime_banner",
+    "count": 1
+  },
+  "group": "banner",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

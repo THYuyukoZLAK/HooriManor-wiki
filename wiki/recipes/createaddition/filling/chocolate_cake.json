@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "item": "createaddition:cake_base_baked"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "create:chocolate",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:chocolate_cake"
+    }
+  ],
+  "type": "create:filling"
+}

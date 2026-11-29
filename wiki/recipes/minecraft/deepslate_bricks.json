@@ -1,0 +1,17 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:polished_deepslate"
+    }
+  },
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "id": "minecraft:deepslate_bricks",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

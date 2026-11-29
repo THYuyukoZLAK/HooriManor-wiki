@@ -1,0 +1,29 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "tag": "c:nuggets/iron"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:chain"
+    }
+  ],
+  "mold": "createdieselgenerators:chain",
+  "type": "createdieselgenerators:compression_molding"
+}

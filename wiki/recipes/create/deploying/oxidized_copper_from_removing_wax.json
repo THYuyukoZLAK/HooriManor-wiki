@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:waxed_oxidized_copper"
+    },
+    {
+      "tag": "minecraft:axes"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:oxidized_copper"
+    }
+  ],
+  "keep_held_item": true,
+  "type": "create:deploying"
+}

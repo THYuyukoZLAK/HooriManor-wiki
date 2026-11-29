@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:purple_single_pane_locometal_window",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:glass_blocks/colorless"
+    },
+    {
+      "item": "railways:purple_riveted_locometal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

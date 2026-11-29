@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:kinetic_battery",
+    "count": 1,
+    "components": {
+      "create_connected:kinetic_battery_charge": 3.6864E7
+    }
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:charged_kinetic_battery"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/diorite"
+  },
+  "result": {
+    "id": "create:polished_cut_diorite_wall",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

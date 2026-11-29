@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:brown_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "interiors:chairs"
+    },
+    {
+      "tag": "c:dyes/brown"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

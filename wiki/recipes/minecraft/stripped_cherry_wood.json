@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:stripped_cherry_log"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:stripped_cherry_wood",
+    "count": 3
+  },
+  "group": "bark",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

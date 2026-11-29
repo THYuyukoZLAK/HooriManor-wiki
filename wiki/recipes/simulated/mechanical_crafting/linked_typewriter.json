@@ -1,0 +1,28 @@
+{
+  "key": {
+    "B": {
+      "tag": "minecraft:buttons"
+    },
+    "G": {
+      "tag": "c:plates/gold"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "T": {
+      "item": "create:transmitter"
+    }
+  },
+  "pattern": [
+    "BBBBT",
+    "BBBBB",
+    " GPG "
+  ],
+  "result": {
+    "id": "simulated:linked_typewriter",
+    "count": 1
+  },
+  "category": "misc",
+  "accept_mirrored": true,
+  "type": "create:mechanical_crafting"
+}

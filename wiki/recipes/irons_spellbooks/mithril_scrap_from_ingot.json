@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "irons_spellbooks:mithril_scrap",
+    "count": 4
+  },
+  "experience": 0.0,
+  "cookingtime": 100,
+  "category": "misc",
+  "ingredient": {
+    "item": "irons_spellbooks:mithril_ingot"
+  },
+  "type": "minecraft:blasting"
+}

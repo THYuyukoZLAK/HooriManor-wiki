@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:white_hinged_locometal_door",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_doors"
+    },
+    {
+      "item": "railways:white_riveted_locometal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

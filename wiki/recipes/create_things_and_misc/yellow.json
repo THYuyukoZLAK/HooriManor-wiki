@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "create_things_and_misc:train_sing_yellow_1",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

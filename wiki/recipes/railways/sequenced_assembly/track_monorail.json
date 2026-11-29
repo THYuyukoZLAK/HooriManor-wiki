@@ -1,0 +1,67 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_monorail"
+          },
+          {
+            "item": "create:metal_girder"
+          }
+        ],
+        {
+          "item": "create:metal_bracket"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_monorail"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_monorail"
+        },
+        {
+          "item": "create:iron_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_monorail"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_monorail"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_monorail"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_monorail",
+      "count": 6
+    }
+  ],
+  "ingredient": {
+    "item": "create:metal_girder"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_monorail"
+  },
+  "type": "create:sequenced_assembly"
+}

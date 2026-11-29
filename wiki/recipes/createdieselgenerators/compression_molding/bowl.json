@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "item": "createdieselgenerators:wood_chip"
+    },
+    {
+      "item": "createdieselgenerators:wood_chip"
+    },
+    {
+      "item": "createdieselgenerators:wood_chip"
+    },
+    {
+      "item": "createdieselgenerators:wood_chip"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bowl"
+    }
+  ],
+  "mold": "createdieselgenerators:bowl",
+  "type": "createdieselgenerators:compression_molding"
+}

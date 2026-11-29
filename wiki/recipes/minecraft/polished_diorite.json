@@ -1,0 +1,17 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:diorite"
+    }
+  },
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "id": "minecraft:polished_diorite",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "create:black_seat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/black"
+    },
+    {
+      "tag": "create:seats"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

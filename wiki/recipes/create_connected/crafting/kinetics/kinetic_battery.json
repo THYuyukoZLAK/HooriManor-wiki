@@ -1,0 +1,27 @@
+{
+  "key": {
+    "b": {
+      "item": "create:brass_casing"
+    },
+    "i": {
+      "item": "create:iron_sheet"
+    },
+    "p": {
+      "item": "create:precision_mechanism"
+    },
+    "r": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    " p ",
+    " b ",
+    "iri"
+  ],
+  "result": {
+    "id": "create_connected:kinetic_battery",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,23 @@
+{
+  "group": "chest_boat",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:bamboo_chest_raft",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "base": {
+        "tag": "c:chests/wooden"
+      },
+      "subtracted": {
+        "tag": "c:chests/trapped"
+      },
+      "type": "neoforge:difference"
+    },
+    {
+      "item": "minecraft:bamboo_raft"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

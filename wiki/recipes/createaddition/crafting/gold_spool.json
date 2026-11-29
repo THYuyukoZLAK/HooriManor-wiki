@@ -1,0 +1,21 @@
+{
+  "key": {
+    "S": {
+      "item": "createaddition:spool"
+    },
+    "W": {
+      "tag": "c:wires/gold"
+    }
+  },
+  "pattern": [
+    " W ",
+    "WSW",
+    " W "
+  ],
+  "result": {
+    "id": "createaddition:gold_spool",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,20 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "minecraft:water",
+      "components": {},
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:diluted_bonemeal",
+      "amount": 200
+    }
+  ],
+  "type": "create:mixing"
+}

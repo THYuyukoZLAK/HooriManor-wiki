@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "simulated:white_symmetric_sail",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "create:white_sail"
+    },
+    {
+      "item": "create:white_sail"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

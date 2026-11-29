@@ -1,0 +1,26 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:cobblestones"
+    },
+    "I": {
+      "item": "create:andesite_alloy"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "S": {
+      "tag": "c:slimeballs"
+    }
+  },
+  "pattern": [
+    "ISI",
+    "CRC"
+  ],
+  "result": {
+    "id": "create:sticker",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

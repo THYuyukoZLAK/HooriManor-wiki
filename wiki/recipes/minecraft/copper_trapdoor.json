@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:copper_trapdoor",
+    "count": 2
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

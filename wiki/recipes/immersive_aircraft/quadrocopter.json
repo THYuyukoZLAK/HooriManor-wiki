@@ -1,0 +1,24 @@
+{
+  "key": {
+    "E": {
+      "item": "immersive_aircraft:engine"
+    },
+    "B": {
+      "item": "minecraft:bamboo"
+    },
+    "P": {
+      "item": "immersive_aircraft:propeller"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "BEB",
+    "PBP"
+  ],
+  "result": {
+    "id": "immersive_aircraft:quadrocopter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

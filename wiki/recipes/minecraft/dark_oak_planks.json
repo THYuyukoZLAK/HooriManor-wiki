@@ -1,0 +1,14 @@
+{
+  "group": "planks",
+  "category": "building",
+  "result": {
+    "id": "minecraft:dark_oak_planks",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:dark_oak_logs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:acacia_planks"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:acacia_stairs",
+    "count": 4
+  },
+  "group": "wooden_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

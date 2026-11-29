@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/veridium"
+  },
+  "result": {
+    "id": "create:cut_veridium_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

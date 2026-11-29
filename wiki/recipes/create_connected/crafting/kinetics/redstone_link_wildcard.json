@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:redstone_link_wildcard",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:transmitter"
+    },
+    {
+      "item": "create:crafter_slot_cover"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

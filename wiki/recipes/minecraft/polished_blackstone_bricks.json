@@ -1,0 +1,17 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:polished_blackstone"
+    }
+  },
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "id": "minecraft:polished_blackstone_bricks",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

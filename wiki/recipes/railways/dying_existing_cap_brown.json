@@ -1,0 +1,16 @@
+{
+  "category": "equipment",
+  "result": {
+    "id": "railways:brown_conductor_cap",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "railways:conductor_caps"
+    },
+    {
+      "tag": "c:dyes/brown"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

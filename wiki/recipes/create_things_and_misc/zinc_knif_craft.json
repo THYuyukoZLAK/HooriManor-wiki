@@ -1,0 +1,20 @@
+{
+  "key": {
+    "1": {
+      "item": "create:zinc_ingot"
+    },
+    "2": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " 1",
+    "2 "
+  ],
+  "result": {
+    "id": "create_things_and_misc:zinc_knife",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "D": {
+      "item": "minecraft:dispenser"
+    },
+    "G": {
+      "item": "immersive_aircraft:industrial_gears"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    " D ",
+    " G ",
+    " C "
+  ],
+  "result": {
+    "id": "immersive_aircraft:rotary_cannon",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

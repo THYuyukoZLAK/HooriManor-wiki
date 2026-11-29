@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "createaddition:electrum_ingot",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "createaddition:electrum_block"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

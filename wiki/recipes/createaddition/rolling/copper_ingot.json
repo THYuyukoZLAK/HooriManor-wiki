@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:copper_rod",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

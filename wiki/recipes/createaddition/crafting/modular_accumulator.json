@@ -1,0 +1,27 @@
+{
+  "key": {
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "C": {
+      "item": "createaddition:capacitor"
+    },
+    "R": {
+      "tag": "c:rods/copper"
+    },
+    "W": {
+      "tag": "c:wires/electrum"
+    }
+  },
+  "pattern": [
+    " R ",
+    "CBC",
+    " W "
+  ],
+  "result": {
+    "id": "createaddition:modular_accumulator",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

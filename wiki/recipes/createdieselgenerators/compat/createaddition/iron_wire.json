@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:iron_wire"
+    }
+  ],
+  "type": "createdieselgenerators:wire_cutting"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:brass_ingot",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/brass"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

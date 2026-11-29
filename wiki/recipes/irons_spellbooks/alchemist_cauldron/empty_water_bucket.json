@@ -1,0 +1,15 @@
+{
+  "input": {
+    "item": "minecraft:bucket"
+  },
+  "result": {
+    "id": "minecraft:water_bucket",
+    "count": 1
+  },
+  "fluid": {
+    "id": "minecraft:water",
+    "amount": 1000
+  },
+  "sound": "minecraft:item.bucket.fill",
+  "type": "irons_spellbooks:alchemist_cauldron_empty"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "item": "create:cardboard_block"
+    },
+    "C": {
+      "tag": "c:ingots/iron"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    " C ",
+    "CAC",
+    "RCR"
+  ],
+  "result": {
+    "id": "create:packager",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

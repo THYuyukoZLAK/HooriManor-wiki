@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:nuggets/gold"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:gold_ingot",
+    "count": 1
+  },
+  "group": "gold_ingot",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

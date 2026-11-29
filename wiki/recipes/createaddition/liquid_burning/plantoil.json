@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "tag": "c:plantoil",
+      "amount": 1000
+    }
+  ],
+  "results": [],
+  "burn_time": 4800,
+  "type": "createaddition:liquid_burning"
+}

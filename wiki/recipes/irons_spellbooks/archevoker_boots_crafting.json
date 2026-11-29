@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:archevoker_boots",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "irons_spellbooks:wizard_base_boots"
+    },
+    {
+      "item": "irons_spellbooks:evocation_rune"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

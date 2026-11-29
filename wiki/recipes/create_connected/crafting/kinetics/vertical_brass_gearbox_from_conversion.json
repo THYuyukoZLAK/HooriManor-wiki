@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:vertical_brass_gearbox",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:brass_gearbox"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:gray_wool"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "results": [
+    {
+      "id": "aeronautics:gray_envelope",
+      "count": 3
+    }
+  ],
+  "type": "create:deploying"
+}

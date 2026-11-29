@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:yellow_floor_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "item": "create:yellow_seat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

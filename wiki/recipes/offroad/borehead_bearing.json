@@ -1,0 +1,24 @@
+{
+  "key": {
+    "G": {
+      "item": "create:gearbox"
+    },
+    "I": {
+      "item": "create:industrial_iron_block"
+    },
+    "S": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "S",
+    "G",
+    "I"
+  ],
+  "result": {
+    "id": "offroad:borehead_bearing",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:cobblestones/deepslate"
+    }
+  },
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "id": "minecraft:polished_deepslate",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

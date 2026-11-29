@@ -1,0 +1,63 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_jungle_wide"
+          },
+          {
+            "item": "railways:track_jungle"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_jungle_wide"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_jungle_wide"
+        },
+        {
+          "item": "minecraft:jungle_slab"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_jungle_wide"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_jungle_wide"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_jungle_wide"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_jungle_wide"
+    }
+  ],
+  "ingredient": {
+    "item": "railways:track_jungle"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_jungle_wide"
+  },
+  "type": "create:sequenced_assembly"
+}

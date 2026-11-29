@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "create:andesite_alloy"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:minecart_coupling"
+    }
+  ],
+  "mold": "createdieselgenerators:chain",
+  "type": "createdieselgenerators:compression_molding"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_veridium_bricks"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_veridium_brick_slab",
+    "count": 6
+  },
+  "group": "cut_veridium_brick_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

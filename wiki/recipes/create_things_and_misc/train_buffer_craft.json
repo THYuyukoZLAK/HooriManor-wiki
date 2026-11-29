@@ -1,0 +1,16 @@
+{
+  "key": {
+    "a": {
+      "item": "create_things_and_misc:sturdy_sheet_block"
+    }
+  },
+  "pattern": [
+    "aa"
+  ],
+  "result": {
+    "id": "create_things_and_misc:train_buffer",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

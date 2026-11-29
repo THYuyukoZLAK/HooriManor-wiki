@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "create:crimson_window"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "create:crimson_window_pane",
+    "count": 16
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

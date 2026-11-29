@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_nugget"
+    }
+  ],
+  "energy": 4000,
+  "max_charge_rate": 360,
+  "type": "createaddition:charging"
+}

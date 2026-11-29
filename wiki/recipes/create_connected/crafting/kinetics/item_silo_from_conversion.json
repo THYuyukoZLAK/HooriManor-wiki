@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:item_silo",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:item_vault"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,27 @@
+{
+  "key": {
+    "E": {
+      "tag": "c:ingots/electrum"
+    },
+    "G": {
+      "tag": "c:dusts/diamond"
+    },
+    "W": {
+      "tag": "c:wires/electrum"
+    },
+    "Z": {
+      "tag": "c:plates/zinc"
+    }
+  },
+  "pattern": [
+    " WW",
+    "EZW",
+    "GE "
+  ],
+  "result": {
+    "id": "createaddition:electrum_amulet",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

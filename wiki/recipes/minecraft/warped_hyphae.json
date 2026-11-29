@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:warped_stem"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:warped_hyphae",
+    "count": 3
+  },
+  "group": "bark",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

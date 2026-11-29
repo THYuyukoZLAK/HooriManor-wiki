@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ingots/zinc"
+  },
+  "result": {
+    "id": "copycats:copycat_iron_trapdoor",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

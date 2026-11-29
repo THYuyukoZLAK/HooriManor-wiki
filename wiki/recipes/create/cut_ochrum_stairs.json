@@ -1,0 +1,19 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_ochrum"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_ochrum_stairs",
+    "count": 4
+  },
+  "group": "cut_ochrum_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

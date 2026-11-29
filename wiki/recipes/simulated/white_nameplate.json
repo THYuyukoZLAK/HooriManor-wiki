@@ -1,0 +1,19 @@
+{
+  "category": "building",
+  "result": {
+    "id": "simulated:white_nameplate",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "create:andesite_alloy"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:parallel_gearbox",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:gearbox"
+    },
+    {
+      "item": "create:large_cogwheel"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:spruce_log"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:spruce_wood",
+    "count": 3
+  },
+  "group": "bark",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "C C",
+    "CFC"
+  ],
+  "result": {
+    "id": "immersive_aircraft:boiler",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

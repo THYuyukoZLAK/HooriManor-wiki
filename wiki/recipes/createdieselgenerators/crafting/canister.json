@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "B": {
+      "tag": "c:barrels/wooden"
+    },
+    "Z": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "A A",
+    "ZBZ",
+    " Z "
+  ],
+  "result": {
+    "id": "createdieselgenerators:canister",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

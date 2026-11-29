@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/crimsite"
+  },
+  "result": {
+    "id": "create:small_crimsite_brick_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "simulated:contraption_diagram",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "simulated:physics_assembler"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

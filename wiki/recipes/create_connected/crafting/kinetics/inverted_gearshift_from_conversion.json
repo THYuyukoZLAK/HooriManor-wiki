@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:inverted_gearshift",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:gearshift"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

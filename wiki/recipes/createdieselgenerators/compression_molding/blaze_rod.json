@@ -1,0 +1,24 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:blaze_rod"
+    }
+  ],
+  "heat_requirement": "heated",
+  "mold": "createdieselgenerators:lines",
+  "type": "createdieselgenerators:compression_molding"
+}

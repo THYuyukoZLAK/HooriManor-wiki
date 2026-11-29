@@ -1,0 +1,21 @@
+{
+  "key": {
+    "A": {
+      "item": "create:large_cogwheel"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "pattern": [
+    " C ",
+    "CAC",
+    " C "
+  ],
+  "result": {
+    "id": "create:chain_conveyor",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

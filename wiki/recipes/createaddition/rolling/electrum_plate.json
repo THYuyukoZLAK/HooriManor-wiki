@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/electrum"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_wire",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "simulated:auger_shaft",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "create:chute"
+    },
+    {
+      "item": "create:shaft"
+    },
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

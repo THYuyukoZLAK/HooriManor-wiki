@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_ingot"
+    }
+  ],
+  "energy": 36000,
+  "max_charge_rate": 360,
+  "type": "createaddition:charging"
+}

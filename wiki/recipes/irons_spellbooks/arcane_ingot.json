@@ -1,0 +1,21 @@
+{
+  "key": {
+    "D": {
+      "item": "irons_spellbooks:arcane_essence"
+    },
+    "W": {
+      "tag": "irons_spellbooks:arcane_ingot_base"
+    }
+  },
+  "pattern": [
+    "DDD",
+    "DWD",
+    "DDD"
+  ],
+  "result": {
+    "id": "irons_spellbooks:arcane_ingot",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

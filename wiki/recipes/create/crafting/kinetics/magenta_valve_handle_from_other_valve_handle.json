@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:magenta_valve_handle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/magenta"
+    },
+    {
+      "tag": "create:valve_handles"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

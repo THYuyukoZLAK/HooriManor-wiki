@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:exposed_cut_copper_stairs"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:cut_copper_stairs"
+    }
+  ],
+  "energy": 4000,
+  "max_charge_rate": 200,
+  "type": "createaddition:charging"
+}

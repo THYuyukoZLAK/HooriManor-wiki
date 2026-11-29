@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:bone_meal",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:frozen_bone"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "tag": "minecraft:planks"
+    },
+    "X": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "#X",
+    "X#"
+  ],
+  "result": {
+    "id": "interiors:seatwood_planks",
+    "count": 3
+  },
+  "group": "building",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

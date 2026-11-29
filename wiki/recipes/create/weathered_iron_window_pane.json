@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "create:weathered_iron_window"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "create:weathered_iron_window_pane",
+    "count": 16
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "P": {
+      "item": "create:cardboard"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "P P",
+    "P P"
+  ],
+  "result": {
+    "id": "create:cardboard_leggings",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

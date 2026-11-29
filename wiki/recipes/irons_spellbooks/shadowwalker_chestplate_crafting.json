@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:shadowwalker_chestplate",
+    "count": 1,
+    "components": {
+      "irons_spellbooks:spell_container": {
+        "mustEquip": true,
+        "data": [],
+        "maxSpells": 1,
+        "spellWheel": true
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "tag": "irons_spellbooks:wizard_base_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:ender_rune"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

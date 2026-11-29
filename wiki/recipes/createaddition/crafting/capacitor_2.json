@@ -1,0 +1,24 @@
+{
+  "key": {
+    "C": {
+      "tag": "c:plates/copper"
+    },
+    "T": {
+      "item": "minecraft:redstone_torch"
+    },
+    "Z": {
+      "tag": "c:plates/zinc"
+    }
+  },
+  "pattern": [
+    "C",
+    "Z",
+    "T"
+  ],
+  "result": {
+    "id": "createaddition:capacitor",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

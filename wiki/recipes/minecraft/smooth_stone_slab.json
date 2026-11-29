@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:smooth_stone"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:smooth_stone_slab",
+    "count": 6
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

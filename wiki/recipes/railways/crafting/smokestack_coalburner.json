@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:plates/iron"
+    },
+    "+": {
+      "item": "minecraft:campfire"
+    }
+  },
+  "pattern": [
+    "# #",
+    "# #",
+    "#+#"
+  ],
+  "result": {
+    "id": "railways:smokestack_coalburner",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

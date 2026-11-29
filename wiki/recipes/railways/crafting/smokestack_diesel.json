@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:plates/iron"
+    },
+    "*": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    "#*#"
+  ],
+  "result": {
+    "id": "railways:smokestack_diesel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

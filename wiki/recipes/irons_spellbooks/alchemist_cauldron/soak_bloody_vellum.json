@@ -1,0 +1,14 @@
+{
+  "base_fluid": {
+    "id": "irons_spellbooks:blood",
+    "amount": 1000
+  },
+  "input": {
+    "item": "irons_spellbooks:hogskin"
+  },
+  "results": [],
+  "byproduct": {
+    "id": "irons_spellbooks:bloody_vellum"
+  },
+  "type": "irons_spellbooks:alchemist_cauldron_brew"
+}

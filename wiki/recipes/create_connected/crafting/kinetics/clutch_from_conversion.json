@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:clutch",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:inverted_clutch"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

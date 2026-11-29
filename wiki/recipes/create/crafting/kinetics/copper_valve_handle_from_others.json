@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:copper_valve_handle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "create:valve_handles"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

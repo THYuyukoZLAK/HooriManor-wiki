@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "minecraft:ancient_debris",
+    "count": 5
+  },
+  "experience": 0.0,
+  "cookingtime": 200,
+  "category": "misc",
+  "ingredient": {
+    "item": "irons_spellbooks:pyrium_ingot"
+  },
+  "type": "minecraft:blasting"
+}

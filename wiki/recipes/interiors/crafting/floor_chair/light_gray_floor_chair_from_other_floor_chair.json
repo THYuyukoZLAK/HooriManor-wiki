@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:light_gray_floor_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "interiors:floor_chairs"
+    },
+    {
+      "tag": "c:dyes/light_gray"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

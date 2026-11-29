@@ -1,0 +1,17 @@
+{
+  "group": "simulated:handle_variants",
+  "category": "misc",
+  "result": {
+    "id": "simulated:light_gray_handle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "simulated:iron_handle"
+    },
+    {
+      "item": "minecraft:light_gray_dye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

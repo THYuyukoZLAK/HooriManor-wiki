@@ -1,0 +1,24 @@
+{
+  "key": {
+    "I": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "C": {
+      "item": "irons_spellbooks:cinder_essence"
+    },
+    "S": {
+      "tag": "irons_spellbooks:mithril_material"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "CSC",
+    "ICI"
+  ],
+  "result": {
+    "id": "irons_spellbooks:upgrade_orb",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

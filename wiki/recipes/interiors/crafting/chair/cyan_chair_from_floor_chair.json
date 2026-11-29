@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:cyan_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "item": "interiors:cyan_floor_chair"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,66 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_blackstone"
+          },
+          {
+            "item": "minecraft:blackstone_slab"
+          }
+        ],
+        {
+          "item": "minecraft:gold_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_blackstone"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_blackstone"
+        },
+        {
+          "item": "minecraft:gold_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_blackstone"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_blackstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_blackstone"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_blackstone"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:blackstone_slab"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_blackstone"
+  },
+  "type": "create:sequenced_assembly"
+}

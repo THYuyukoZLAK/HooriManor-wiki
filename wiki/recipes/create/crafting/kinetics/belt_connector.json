@@ -1,0 +1,17 @@
+{
+  "key": {
+    "D": {
+      "item": "minecraft:dried_kelp"
+    }
+  },
+  "pattern": [
+    "DDD",
+    "DDD"
+  ],
+  "result": {
+    "id": "create:belt_connector",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

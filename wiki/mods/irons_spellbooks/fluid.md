@@ -1,0 +1,20 @@
+# Iron's Spells 'n Spellbooks · 流体
+
+[模组主页](wiki:irons_spellbooks:index)
+
+- [血](wiki:irons_spellbooks:fluid/blood)
+- [普通墨水](wiki:irons_spellbooks:fluid/common_ink)
+- [史诗墨水](wiki:irons_spellbooks:fluid/epic_ink)
+- [闪避药剂](wiki:irons_spellbooks:fluid/evasion_elixir)
+- [强效闪避药剂](wiki:irons_spellbooks:fluid/greater_evasion_elixir)
+- [强效治疗药剂](wiki:irons_spellbooks:fluid/greater_healing_elixir)
+- [强效隐身药剂](wiki:irons_spellbooks:fluid/greater_invisibility_elixir)
+- [强效橡肤药剂](wiki:irons_spellbooks:fluid/greater_oakskin_elixir)
+- [冰霜毒液](wiki:irons_spellbooks:fluid/ice_venom)
+- [隐身药剂](wiki:irons_spellbooks:fluid/invisibility_elixir)
+- [传说墨水](wiki:irons_spellbooks:fluid/legendary_ink)
+- [橡肤药剂](wiki:irons_spellbooks:fluid/oakskin_elixir)
+- [药水](wiki:irons_spellbooks:fluid/potion)
+- [稀有墨水](wiki:irons_spellbooks:fluid/rare_ink)
+- [永恒浆液](wiki:irons_spellbooks:fluid/timeless_slurry)
+- [卓越墨水](wiki:irons_spellbooks:fluid/uncommon_ink)

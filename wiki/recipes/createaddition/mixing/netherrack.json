@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:cobblestones"
+    },
+    {
+      "item": "create:cinder_flour"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "minecraft:lava",
+      "amount": 25
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:netherrack"
+    }
+  ],
+  "type": "create:mixing"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "createaddition:festive_spool",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "createaddition:copper_spool"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "item": "createaddition:biomass"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

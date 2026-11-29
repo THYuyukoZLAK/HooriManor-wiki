@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:large_cogwheel",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:shaft"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "tag": "minecraft:planks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

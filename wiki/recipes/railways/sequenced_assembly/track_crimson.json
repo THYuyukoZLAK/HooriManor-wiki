@@ -1,0 +1,66 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_crimson"
+          },
+          {
+            "item": "minecraft:crimson_slab"
+          }
+        ],
+        {
+          "item": "minecraft:gold_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_crimson"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_crimson"
+        },
+        {
+          "item": "minecraft:gold_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_crimson"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_crimson"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_crimson"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_crimson"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:crimson_slab"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_crimson"
+  },
+  "type": "create:sequenced_assembly"
+}

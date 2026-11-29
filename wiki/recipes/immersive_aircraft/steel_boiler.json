@@ -1,0 +1,24 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    },
+    "B": {
+      "item": "immersive_aircraft:boiler"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CBC",
+    "CFC"
+  ],
+  "result": {
+    "id": "immersive_aircraft:steel_boiler",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    }
+  },
+  "pattern": [
+    "OOO",
+    "GGG",
+    "OOO"
+  ],
+  "result": {
+    "id": "minecraft:respawn_anchor",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

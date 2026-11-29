@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:rare_ink"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "irons_spellbooks:rare_ink",
+      "amount": 250
+    }
+  ],
+  "type": "create:emptying"
+}

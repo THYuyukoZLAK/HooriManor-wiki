@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/scorchia"
+  },
+  "result": {
+    "id": "create:polished_cut_scorchia_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "item": "immersive_aircraft:airship"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    }
+  },
+  "pattern": [
+    "CAC",
+    "CHC",
+    "   "
+  ],
+  "result": {
+    "id": "immersive_aircraft:cargo_airship",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

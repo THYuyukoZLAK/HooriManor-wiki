@@ -1,0 +1,18 @@
+{
+  "key": {
+    "G": {
+      "tag": "c:glass_blocks/colorless"
+    }
+  },
+  "pattern": [
+    "G G",
+    "G G",
+    " G "
+  ],
+  "result": {
+    "id": "railways:empty_paint_pitcher",
+    "count": 5
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

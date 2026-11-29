@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:mangrove_log"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:mangrove_wood",
+    "count": 3
+  },
+  "group": "bark",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

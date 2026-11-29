@@ -1,0 +1,76 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_bamboo"
+          },
+          {
+            "item": "minecraft:bamboo"
+          }
+        ],
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_bamboo"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_bamboo"
+        },
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_bamboo"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_bamboo"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_bamboo"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_bamboo"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:bamboo"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_bamboo"
+  },
+  "type": "create:sequenced_assembly"
+}

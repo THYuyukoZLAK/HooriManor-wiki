@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "minecraft:name_tag",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/black"
+    },
+    {
+      "tag": "c:strings"
+    },
+    {
+      "item": "create:cardboard"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

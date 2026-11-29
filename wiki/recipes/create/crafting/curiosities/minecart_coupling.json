@@ -1,0 +1,21 @@
+{
+  "key": {
+    "E": {
+      "item": "create:andesite_alloy"
+    },
+    "O": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "  E",
+    " O ",
+    "E  "
+  ],
+  "result": {
+    "id": "create:minecart_coupling",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

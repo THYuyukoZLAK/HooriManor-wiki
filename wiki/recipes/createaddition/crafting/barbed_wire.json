@@ -1,0 +1,18 @@
+{
+  "key": {
+    "W": {
+      "tag": "c:wires/iron"
+    }
+  },
+  "pattern": [
+    " W ",
+    "W W",
+    " W "
+  ],
+  "result": {
+    "id": "createaddition:barbed_wire",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

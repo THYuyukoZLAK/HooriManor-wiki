@@ -1,0 +1,30 @@
+{
+  "key": {
+    "P": {
+      "item": "createdieselgenerators:engine_piston"
+    },
+    "Q": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "B": {
+      "tag": "c:storage_blocks/brass"
+    },
+    "S": {
+      "item": "minecraft:polished_blackstone_slab"
+    },
+    "F": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "pattern": [
+    " Q ",
+    "PBP",
+    "SFS"
+  ],
+  "result": {
+    "id": "createdieselgenerators:diesel_engine",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "createaddition:gold_rod"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_rod"
+    }
+  ],
+  "energy": 18000,
+  "max_charge_rate": 360,
+  "type": "createaddition:charging"
+}

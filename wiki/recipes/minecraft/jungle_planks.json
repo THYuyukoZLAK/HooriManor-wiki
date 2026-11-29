@@ -1,0 +1,14 @@
+{
+  "group": "planks",
+  "category": "building",
+  "result": {
+    "id": "minecraft:jungle_planks",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:jungle_logs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

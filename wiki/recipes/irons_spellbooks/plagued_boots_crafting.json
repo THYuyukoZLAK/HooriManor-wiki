@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:plagued_boots",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "irons_spellbooks:wizard_base_boots"
+    },
+    {
+      "item": "irons_spellbooks:nature_rune"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

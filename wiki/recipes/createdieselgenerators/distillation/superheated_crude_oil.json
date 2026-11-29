@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "tag": "c:crude_oil",
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "createdieselgenerators:diesel",
+      "amount": 75
+    },
+    {
+      "id": "createdieselgenerators:gasoline",
+      "amount": 75
+    }
+  ],
+  "processing_time": 40,
+  "heat_requirement": "superheated",
+  "type": "createdieselgenerators:distillation"
+}

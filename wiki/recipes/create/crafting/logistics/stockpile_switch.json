@@ -1,0 +1,24 @@
+{
+  "key": {
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "I": {
+      "item": "minecraft:comparator"
+    },
+    "R": {
+      "item": "create:electron_tube"
+    }
+  },
+  "pattern": [
+    "R",
+    "B",
+    "I"
+  ],
+  "result": {
+    "id": "create:stockpile_switch",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

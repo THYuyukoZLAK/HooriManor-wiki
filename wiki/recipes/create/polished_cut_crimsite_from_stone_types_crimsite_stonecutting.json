@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/crimsite"
+  },
+  "result": {
+    "id": "create:polished_cut_crimsite",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

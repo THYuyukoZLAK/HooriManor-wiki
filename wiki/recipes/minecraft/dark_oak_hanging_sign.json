@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:stripped_dark_oak_log"
+    },
+    "X": {
+      "item": "minecraft:chain"
+    }
+  },
+  "pattern": [
+    "X X",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:dark_oak_hanging_sign",
+    "count": 6
+  },
+  "group": "hanging_sign",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

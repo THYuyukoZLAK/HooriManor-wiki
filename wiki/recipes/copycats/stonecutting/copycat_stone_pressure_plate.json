@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ingots/zinc"
+  },
+  "result": {
+    "id": "copycats:copycat_stone_pressure_plate",
+    "count": 4
+  },
+  "type": "minecraft:stonecutting"
+}

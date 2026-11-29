@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:wandering_magician_boots",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:leather_boots"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

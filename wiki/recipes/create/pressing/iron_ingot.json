@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:iron_sheet"
+    }
+  ],
+  "type": "create:pressing"
+}

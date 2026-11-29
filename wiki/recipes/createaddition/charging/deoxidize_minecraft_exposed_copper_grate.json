@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:exposed_copper_grate"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:copper_grate"
+    }
+  ],
+  "energy": 4000,
+  "max_charge_rate": 200,
+  "type": "createaddition:charging"
+}

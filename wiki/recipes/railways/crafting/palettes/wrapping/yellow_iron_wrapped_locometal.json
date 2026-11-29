@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "item": "railways:yellow_slashed_locometal"
+    },
+    "d": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "###",
+    "#d#",
+    "###"
+  ],
+  "result": {
+    "id": "railways:yellow_iron_wrapped_locometal",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

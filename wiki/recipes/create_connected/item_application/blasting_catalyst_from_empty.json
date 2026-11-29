@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "create_connected:empty_fan_catalyst"
+    },
+    {
+      "item": "minecraft:lava_bucket"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_connected:fan_blasting_catalyst"
+    }
+  ],
+  "type": "create:item_application"
+}

@@ -1,0 +1,20 @@
+{
+  "key": {
+    "a": {
+      "item": "minecraft:copper_ingot"
+    },
+    "b": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " a",
+    "b "
+  ],
+  "result": {
+    "id": "create_things_and_misc:copper_knife",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

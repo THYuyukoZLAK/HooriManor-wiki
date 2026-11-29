@@ -1,0 +1,20 @@
+{
+  "key": {
+    "#": {
+      "item": "railways:purple_slashed_locometal"
+    },
+    ".": {
+      "item": "railways:white_slashed_locometal"
+    }
+  },
+  "pattern": [
+    ".#",
+    "#."
+  ],
+  "result": {
+    "id": "railways:purple_hazard_stripes_diagonal_on_white",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

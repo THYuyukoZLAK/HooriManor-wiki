@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:pink_floor_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "interiors:floor_chairs"
+    },
+    {
+      "tag": "c:dyes/pink"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

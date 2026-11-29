@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "createaddition:biomass_pellet",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "createaddition:biomass_pellet_block"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

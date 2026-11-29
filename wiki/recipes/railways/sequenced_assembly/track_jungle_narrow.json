@@ -1,0 +1,68 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_jungle_narrow"
+          },
+          {
+            "item": "minecraft:jungle_slab"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_jungle_narrow"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_jungle_narrow"
+        },
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_jungle_narrow"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_jungle_narrow"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_jungle_narrow"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_jungle_narrow"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:jungle_slab"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_jungle_narrow"
+  },
+  "type": "create:sequenced_assembly"
+}

@@ -1,0 +1,14 @@
+{
+  "fluid": {
+    "id": "irons_spellbooks:timeless_slurry",
+    "amount": 250
+  },
+  "input": {
+    "item": "irons_spellbooks:timeless_slurry"
+  },
+  "result": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "type": "irons_spellbooks:alchemist_cauldron_fill"
+}

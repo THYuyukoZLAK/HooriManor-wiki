@@ -1,0 +1,30 @@
+{
+  "key": {
+    "B": {
+      "item": "create:empty_blaze_burner"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "I": {
+      "tag": "c:ingots/brass"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "F": {
+      "item": "minecraft:flint_and_steel"
+    }
+  },
+  "pattern": [
+    "FIF",
+    " S ",
+    "ABA"
+  ],
+  "result": {
+    "id": "createdieselgenerators:burner",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

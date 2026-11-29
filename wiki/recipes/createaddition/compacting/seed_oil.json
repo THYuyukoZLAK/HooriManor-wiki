@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:seeds"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:seed_oil",
+      "amount": 100
+    }
+  ],
+  "type": "create:compacting"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:empty_ticket"
+    }
+  ],
+  "type": "create:pressing"
+}

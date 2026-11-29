@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:lime_wool"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:lime_carpet",
+    "count": 3
+  },
+  "group": "carpet",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

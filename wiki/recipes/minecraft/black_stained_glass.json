@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:glass"
+    },
+    "X": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:black_stained_glass",
+    "count": 8
+  },
+  "group": "stained_glass",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

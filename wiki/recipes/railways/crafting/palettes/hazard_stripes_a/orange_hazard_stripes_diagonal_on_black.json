@@ -1,0 +1,20 @@
+{
+  "key": {
+    "#": {
+      "item": "railways:orange_slashed_locometal"
+    },
+    ".": {
+      "item": "railways:black_slashed_locometal"
+    }
+  },
+  "pattern": [
+    ".#",
+    "#."
+  ],
+  "result": {
+    "id": "railways:orange_hazard_stripes_diagonal_on_black",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

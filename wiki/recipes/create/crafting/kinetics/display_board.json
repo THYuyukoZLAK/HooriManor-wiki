@@ -1,0 +1,19 @@
+{
+  "key": {
+    "A": {
+      "item": "create:electron_tube"
+    },
+    "P": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "PAP"
+  ],
+  "result": {
+    "id": "create:display_board",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

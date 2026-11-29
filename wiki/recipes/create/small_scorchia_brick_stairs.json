@@ -1,0 +1,19 @@
+{
+  "key": {
+    "X": {
+      "item": "create:small_scorchia_bricks"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "id": "create:small_scorchia_brick_stairs",
+    "count": 4
+  },
+  "group": "small_scorchia_brick_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

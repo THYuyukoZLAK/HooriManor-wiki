@@ -1,0 +1,22 @@
+{
+  "base_fluid": {
+    "id": "irons_spellbooks:potion",
+    "amount": 1000,
+    "components": {
+      "irons_spellbooks:potion_bottle_type": "regular",
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_healing"
+      }
+    }
+  },
+  "input": {
+    "item": "minecraft:amethyst_shard"
+  },
+  "results": [
+    {
+      "id": "irons_spellbooks:greater_healing_elixir",
+      "amount": 250
+    }
+  ],
+  "type": "irons_spellbooks:alchemist_cauldron_brew"
+}

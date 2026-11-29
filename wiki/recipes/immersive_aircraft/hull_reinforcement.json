@@ -1,0 +1,21 @@
+{
+  "key": {
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "III",
+    "HHH",
+    "III"
+  ],
+  "result": {
+    "id": "immersive_aircraft:hull_reinforcement",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

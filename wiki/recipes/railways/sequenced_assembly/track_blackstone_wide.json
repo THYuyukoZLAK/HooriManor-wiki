@@ -1,0 +1,63 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_blackstone_wide"
+          },
+          {
+            "item": "railways:track_blackstone"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_blackstone_wide"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_blackstone_wide"
+        },
+        {
+          "item": "minecraft:blackstone_slab"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_blackstone_wide"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_blackstone_wide"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_blackstone_wide"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_blackstone_wide"
+    }
+  ],
+  "ingredient": {
+    "item": "railways:track_blackstone"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_blackstone_wide"
+  },
+  "type": "create:sequenced_assembly"
+}

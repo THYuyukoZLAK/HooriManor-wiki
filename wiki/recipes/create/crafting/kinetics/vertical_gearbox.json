@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "create:andesite_casing"
+    },
+    "C": {
+      "item": "create:cogwheel"
+    }
+  },
+  "pattern": [
+    "C C",
+    " B ",
+    "C C"
+  ],
+  "result": {
+    "id": "create:vertical_gearbox",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

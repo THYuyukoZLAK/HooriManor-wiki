@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:blue_carpet",
+    "count": 3
+  },
+  "group": "carpet",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

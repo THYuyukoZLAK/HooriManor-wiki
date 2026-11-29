@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "tag": "c:biofuel",
+      "amount": 1000
+    }
+  ],
+  "results": [],
+  "burn_time": 24000,
+  "superheated": true,
+  "type": "createaddition:liquid_burning"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "R": {
+      "tag": "c:rods/iron"
+    }
+  },
+  "pattern": [
+    "P",
+    "R",
+    "P"
+  ],
+  "result": {
+    "id": "createaddition:spool",
+    "count": 24
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "g": {
+      "item": "create:gearbox"
+    },
+    "s": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    " s ",
+    "sgs",
+    " s "
+  ],
+  "result": {
+    "id": "create_connected:cross_connector",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

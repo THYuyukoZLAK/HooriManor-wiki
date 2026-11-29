@@ -1,0 +1,68 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_stripped_bamboo_narrow"
+          },
+          {
+            "item": "minecraft:bamboo_slab"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_stripped_bamboo_narrow"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_stripped_bamboo_narrow"
+        },
+        [
+          {
+            "tag": "c:nuggets/iron"
+          },
+          {
+            "tag": "c:nuggets/zinc"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_stripped_bamboo_narrow"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_stripped_bamboo_narrow"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_stripped_bamboo_narrow"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_stripped_bamboo_narrow"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:bamboo_slab"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_stripped_bamboo_narrow"
+  },
+  "type": "create:sequenced_assembly"
+}

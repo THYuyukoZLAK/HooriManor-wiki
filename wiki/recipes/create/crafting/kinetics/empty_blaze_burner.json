@@ -1,0 +1,21 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:netherracks"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    " I ",
+    "IAI",
+    " I "
+  ],
+  "result": {
+    "id": "create:empty_blaze_burner",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

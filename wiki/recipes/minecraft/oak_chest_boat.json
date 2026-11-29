@@ -1,0 +1,23 @@
+{
+  "group": "chest_boat",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:oak_chest_boat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "base": {
+        "tag": "c:chests/wooden"
+      },
+      "subtracted": {
+        "tag": "c:chests/trapped"
+      },
+      "type": "neoforge:difference"
+    },
+    {
+      "item": "minecraft:oak_boat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_half_layer",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "copycats:copycat_stacked_half_layer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

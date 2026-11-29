@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "irons_spellbooks:evasion_elixir",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "irons_spellbooks:evasion_elixir"
+    }
+  ],
+  "type": "create:filling"
+}

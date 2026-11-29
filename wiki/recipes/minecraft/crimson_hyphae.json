@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:crimson_stem"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:crimson_hyphae",
+    "count": 3
+  },
+  "group": "bark",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

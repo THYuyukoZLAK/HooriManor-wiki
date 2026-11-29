@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "create:pink_seat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/pink"
+    },
+    {
+      "tag": "create:seats"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

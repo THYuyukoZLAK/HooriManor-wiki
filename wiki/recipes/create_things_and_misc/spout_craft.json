@@ -1,0 +1,31 @@
+{
+  "key": {
+    "A": {
+      "item": "create:fluid_tank"
+    },
+    "L": {
+      "item": "create:fluid_pipe"
+    },
+    "R": {
+      "item": "create:precision_mechanism"
+    },
+    "S": {
+      "item": "create:spout"
+    },
+    "K": {
+      "item": "create:copper_sheet"
+    }
+  },
+  "pattern": [
+    " A  ",
+    "LKKS",
+    "LR  "
+  ],
+  "result": {
+    "id": "create_things_and_misc:spout_gun",
+    "count": 1
+  },
+  "category": "misc",
+  "accept_mirrored": true,
+  "type": "create:mechanical_crafting"
+}

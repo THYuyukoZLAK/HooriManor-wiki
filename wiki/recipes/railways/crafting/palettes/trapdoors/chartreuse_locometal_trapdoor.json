@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:chartreuse_locometal_trapdoor",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_trapdoors"
+    },
+    {
+      "item": "railways:chartreuse_riveted_locometal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

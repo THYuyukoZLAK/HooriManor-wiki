@@ -1,0 +1,26 @@
+{
+  "key": {
+    "C": {
+      "item": "irons_spellbooks:magic_cloth"
+    }
+  },
+  "pattern": [
+    "C C",
+    "CCC",
+    "CCC"
+  ],
+  "result": {
+    "id": "irons_spellbooks:wizard_chestplate",
+    "count": 1,
+    "components": {
+      "irons_spellbooks:spell_container": {
+        "mustEquip": true,
+        "data": [],
+        "maxSpells": 1,
+        "spellWheel": true
+      }
+    }
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

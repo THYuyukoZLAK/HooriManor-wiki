@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "# #",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:minecart",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

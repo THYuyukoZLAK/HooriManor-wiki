@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "create_things_and_misc:sturdy_sheet_block"
+  },
+  "result": {
+    "id": "create_things_and_misc:sturdy_sheet_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

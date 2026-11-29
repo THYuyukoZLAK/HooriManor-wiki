@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:magenta_wool"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "results": [
+    {
+      "id": "aeronautics:magenta_envelope",
+      "count": 3
+    }
+  ],
+  "type": "create:deploying"
+}

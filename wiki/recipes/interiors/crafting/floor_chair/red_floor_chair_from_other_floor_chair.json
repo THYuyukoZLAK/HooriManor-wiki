@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:red_floor_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "interiors:floor_chairs"
+    },
+    {
+      "tag": "c:dyes/red"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

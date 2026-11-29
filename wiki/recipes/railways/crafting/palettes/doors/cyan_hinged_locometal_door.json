@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:cyan_hinged_locometal_door",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_doors"
+    },
+    {
+      "item": "railways:cyan_riveted_locometal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:white_wool"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "results": [
+    {
+      "id": "aeronautics:white_envelope",
+      "count": 3
+    }
+  ],
+  "type": "create:deploying"
+}

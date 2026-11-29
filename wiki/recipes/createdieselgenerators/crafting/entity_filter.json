@@ -1,0 +1,19 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:nuggets/copper"
+    },
+    "S": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    "ASA"
+  ],
+  "result": {
+    "id": "createdieselgenerators:entity_filter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

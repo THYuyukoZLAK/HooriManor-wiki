@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    {
+      "item": "create_things_and_misc:glue_packaging"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "create_things_and_misc:slime",
+      "components": {},
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "create:super_glue"
+    }
+  ],
+  "type": "create:filling"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:ice_staff",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:frosted_helve"
+    },
+    {
+      "item": "irons_spellbooks:permafrost_shard"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

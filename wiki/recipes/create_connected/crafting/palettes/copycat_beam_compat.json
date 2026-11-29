@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_beam",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:copycat_beam"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "createaddition:diamond_grit_sandpaper",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "tag": "c:dusts/diamond"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

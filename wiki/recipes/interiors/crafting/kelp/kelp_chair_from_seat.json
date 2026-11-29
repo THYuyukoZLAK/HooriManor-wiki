@@ -1,0 +1,17 @@
+{
+  "group": "building",
+  "category": "misc",
+  "result": {
+    "id": "interiors:kelp_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "interiors:kelp_seat"
+    },
+    {
+      "tag": "minecraft:planks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

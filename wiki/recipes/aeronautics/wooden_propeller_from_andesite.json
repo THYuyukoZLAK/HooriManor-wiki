@@ -1,0 +1,14 @@
+{
+  "group": "aeronautics:propeller_style",
+  "category": "misc",
+  "result": {
+    "id": "aeronautics:wooden_propeller",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "aeronautics:andesite_propeller"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

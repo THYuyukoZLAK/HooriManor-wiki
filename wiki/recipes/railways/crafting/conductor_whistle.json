@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:conductor_whistle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/copper"
+    },
+    {
+      "tag": "c:nuggets/brass"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

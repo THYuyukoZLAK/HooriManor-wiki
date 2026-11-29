@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:cobblestones"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:lava",
+      "amount": 50
+    }
+  ],
+  "heat_requirement": "superheated",
+  "type": "create:mixing"
+}

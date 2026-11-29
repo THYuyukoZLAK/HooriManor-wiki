@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_deepslate"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_deepslate_slab",
+    "count": 6
+  },
+  "group": "cut_deepslate_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

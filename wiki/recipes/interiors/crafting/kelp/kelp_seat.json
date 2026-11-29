@@ -1,0 +1,17 @@
+{
+  "group": "building",
+  "category": "misc",
+  "result": {
+    "id": "interiors:kelp_seat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "tag": "minecraft:wooden_slabs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

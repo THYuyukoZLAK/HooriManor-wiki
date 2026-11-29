@@ -1,0 +1,36 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:note_block"
+    },
+    "G": {
+      "item": "immersive_aircraft:gyroscope"
+    },
+    "I": {
+      "item": "minecraft:gold_ingot"
+    },
+    "L": {
+      "item": "minecraft:redstone_lamp"
+    },
+    "N": {
+      "item": "minecraft:gold_nugget"
+    },
+    "P": {
+      "item": "minecraft:glass_pane"
+    },
+    "V": {
+      "item": "minecraft:lever"
+    }
+  },
+  "pattern": [
+    "NPN",
+    "ILI",
+    "SGV"
+  ],
+  "result": {
+    "id": "immersive_aircraft:gyroscope_hud",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

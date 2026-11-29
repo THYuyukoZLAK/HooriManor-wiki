@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:brass_sheet"
+    }
+  ],
+  "type": "createdieselgenerators:hammering"
+}

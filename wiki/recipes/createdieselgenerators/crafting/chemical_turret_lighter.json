@@ -1,0 +1,30 @@
+{
+  "key": {
+    "G": {
+      "item": "create:cogwheel"
+    },
+    "S": {
+      "item": "createdieselgenerators:chemical_sprayer_lighter"
+    },
+    "B": {
+      "tag": "c:plates/copper"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "pattern": [
+    "PBS",
+    " G ",
+    "BCB"
+  ],
+  "result": {
+    "id": "createdieselgenerators:chemical_turret",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

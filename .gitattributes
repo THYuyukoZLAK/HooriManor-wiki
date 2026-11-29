@@ -1,0 +1,5 @@
+# Keep document bytes identical to the verified Minecraft publication on every OS.
+wiki/** -text
+audit/** -text
+/.gitattributes text eol=lf
+/README.md text eol=lf

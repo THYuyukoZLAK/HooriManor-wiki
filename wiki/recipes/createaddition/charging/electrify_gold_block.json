@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:gold_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_block"
+    }
+  ],
+  "energy": 324000,
+  "max_charge_rate": 360,
+  "type": "createaddition:charging"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "minecraft:lightning_rod",
+    "count": 1
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "+": {
+      "item": "minecraft:campfire"
+    },
+    ".": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    ".+."
+  ],
+  "result": {
+    "id": "railways:smokestack_long",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "tag": "c:barrels/wooden"
+    }
+  },
+  "pattern": [
+    "B",
+    "C",
+    "B"
+  ],
+  "result": {
+    "id": "create:item_vault",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

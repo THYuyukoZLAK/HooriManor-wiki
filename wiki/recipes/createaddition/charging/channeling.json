@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:enchanted_book",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "levels": {
+            "minecraft:channeling": 1
+          }
+        }
+      }
+    }
+  ],
+  "energy": 1000000,
+  "max_charge_rate": 360,
+  "type": "createaddition:charging"
+}

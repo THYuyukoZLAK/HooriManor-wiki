@@ -1,0 +1,17 @@
+{
+  "group": "simualted:nameplate_dyeing",
+  "category": "building",
+  "result": {
+    "id": "simulated:light_gray_nameplate",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/light_gray"
+    },
+    {
+      "tag": "simulated:nameplate_items"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

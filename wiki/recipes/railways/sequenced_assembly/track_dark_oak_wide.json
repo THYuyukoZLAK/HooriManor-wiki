@@ -1,0 +1,63 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_dark_oak_wide"
+          },
+          {
+            "item": "railways:track_dark_oak"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_dark_oak_wide"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_dark_oak_wide"
+        },
+        {
+          "item": "minecraft:dark_oak_slab"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_dark_oak_wide"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_dark_oak_wide"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_dark_oak_wide"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_dark_oak_wide"
+    }
+  ],
+  "ingredient": {
+    "item": "railways:track_dark_oak"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_dark_oak_wide"
+  },
+  "type": "create:sequenced_assembly"
+}

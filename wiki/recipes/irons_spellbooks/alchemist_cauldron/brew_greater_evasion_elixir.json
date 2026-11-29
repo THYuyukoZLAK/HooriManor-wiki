@@ -1,0 +1,16 @@
+{
+  "base_fluid": {
+    "id": "irons_spellbooks:evasion_elixir",
+    "amount": 250
+  },
+  "input": {
+    "item": "minecraft:dragon_breath"
+  },
+  "results": [
+    {
+      "id": "irons_spellbooks:greater_evasion_elixir",
+      "amount": 250
+    }
+  ],
+  "type": "irons_spellbooks:alchemist_cauldron_brew"
+}

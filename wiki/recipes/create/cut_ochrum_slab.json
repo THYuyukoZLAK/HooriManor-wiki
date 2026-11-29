@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_ochrum"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_ochrum_slab",
+    "count": 6
+  },
+  "group": "cut_ochrum_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

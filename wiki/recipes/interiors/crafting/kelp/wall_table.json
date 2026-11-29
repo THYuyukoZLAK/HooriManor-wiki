@@ -1,0 +1,20 @@
+{
+  "key": {
+    "#": {
+      "tag": "minecraft:planks"
+    },
+    "X": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "#X#"
+  ],
+  "result": {
+    "id": "interiors:wall_mounted_table",
+    "count": 4
+  },
+  "group": "building",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

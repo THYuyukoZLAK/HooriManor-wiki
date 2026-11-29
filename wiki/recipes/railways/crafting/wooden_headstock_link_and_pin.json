@@ -1,0 +1,20 @@
+{
+  "key": {
+    "#": {
+      "tag": "railways:deco_couplers"
+    },
+    "_": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    " # ",
+    "___"
+  ],
+  "result": {
+    "id": "railways:wooden_headstock_link_and_pin",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:nuggets/zinc"
+    },
+    "S": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    "ASA"
+  ],
+  "result": {
+    "id": "create:package_filter",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

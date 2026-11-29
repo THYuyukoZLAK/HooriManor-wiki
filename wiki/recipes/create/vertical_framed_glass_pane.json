@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "create:vertical_framed_glass"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "create:vertical_framed_glass_pane",
+    "count": 16
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

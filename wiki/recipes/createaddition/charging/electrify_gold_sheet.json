@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "create:golden_sheet"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_sheet"
+    }
+  ],
+  "energy": 36000,
+  "max_charge_rate": 360,
+  "type": "createaddition:charging"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:black_wool"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:black_carpet",
+    "count": 3
+  },
+  "group": "carpet",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

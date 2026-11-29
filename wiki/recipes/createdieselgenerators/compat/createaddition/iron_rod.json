@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:iron_rod"
+    }
+  ],
+  "type": "createdieselgenerators:wire_cutting"
+}

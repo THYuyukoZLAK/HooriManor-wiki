@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "B": {
+      "item": "minecraft:barrel"
+    },
+    "D": {
+      "tag": "c:dyes/light_blue"
+    }
+  },
+  "pattern": [
+    "D",
+    "B",
+    "A"
+  ],
+  "result": {
+    "id": "create:light_blue_postbox",
+    "count": 1
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

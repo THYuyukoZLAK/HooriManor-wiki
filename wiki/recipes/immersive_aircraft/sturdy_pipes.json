@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "  C",
+    "ICI",
+    "C  "
+  ],
+  "result": {
+    "id": "immersive_aircraft:sturdy_pipes",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

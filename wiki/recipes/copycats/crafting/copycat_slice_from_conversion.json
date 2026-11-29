@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_slice",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "copycats:copycat_vertical_slice"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

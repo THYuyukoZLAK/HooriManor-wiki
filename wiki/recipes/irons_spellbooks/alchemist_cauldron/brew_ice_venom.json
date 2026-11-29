@@ -1,0 +1,16 @@
+{
+  "base_fluid": {
+    "id": "minecraft:water",
+    "amount": 250
+  },
+  "input": {
+    "item": "irons_spellbooks:icy_fang"
+  },
+  "results": [
+    {
+      "id": "irons_spellbooks:ice_venom",
+      "amount": 250
+    }
+  ],
+  "type": "irons_spellbooks:alchemist_cauldron_brew"
+}

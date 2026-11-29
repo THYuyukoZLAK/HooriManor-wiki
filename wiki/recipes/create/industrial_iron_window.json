@@ -1,0 +1,20 @@
+{
+  "key": {
+    "#": {
+      "item": "create:industrial_iron_block"
+    },
+    "X": {
+      "tag": "c:glass_blocks/colorless"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#X#"
+  ],
+  "result": {
+    "id": "create:industrial_iron_window",
+    "count": 2
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

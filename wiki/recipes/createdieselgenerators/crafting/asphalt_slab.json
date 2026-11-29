@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": {
+      "item": "createdieselgenerators:asphalt_block"
+    }
+  },
+  "pattern": [
+    "AAA"
+  ],
+  "result": {
+    "id": "createdieselgenerators:asphalt_slab",
+    "count": 6
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

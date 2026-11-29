@@ -1,0 +1,71 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "create_things_and_misc:incomplete_mending_rune"
+          },
+          {
+            "item": "create_things_and_misc:experience_sheet"
+          }
+        ],
+        {
+          "item": "create_things_and_misc:rose_quartz_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_things_and_misc:incomplete_mending_rune"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "create_things_and_misc:incomplete_mending_rune"
+        },
+        {
+          "item": "create:experience_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_things_and_misc:incomplete_mending_rune"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "create_things_and_misc:incomplete_mending_rune"
+        },
+        {
+          "item": "create:experience_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_things_and_misc:mending_rune"
+        }
+      ],
+      "type": "create:deploying"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:mending_rune",
+      "chance": 100.0
+    }
+  ],
+  "loops": 10,
+  "ingredient": {
+    "item": "create_things_and_misc:experience_sheet"
+  },
+  "transitional_item": {
+    "id": "create_things_and_misc:incomplete_mending_rune"
+  },
+  "type": "create:sequenced_assembly"
+}

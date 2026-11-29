@@ -1,0 +1,19 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:lime_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "item": "minecraft:lime_wool"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

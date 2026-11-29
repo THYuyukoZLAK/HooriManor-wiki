@@ -1,0 +1,30 @@
+{
+  "key": {
+    "S": {
+      "item": "immersive_aircraft:sail"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    },
+    "G": {
+      "item": "immersive_aircraft:industrial_gears"
+    },
+    "A": {
+      "item": "immersive_aircraft:cargo_airship"
+    }
+  },
+  "pattern": [
+    "SHS",
+    "EAE",
+    "HGH"
+  ],
+  "result": {
+    "id": "immersive_aircraft:warship",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

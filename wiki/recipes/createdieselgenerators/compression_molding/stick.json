@@ -1,0 +1,24 @@
+{
+  "ingredients": [
+    {
+      "item": "createdieselgenerators:wood_chip"
+    },
+    {
+      "item": "createdieselgenerators:wood_chip"
+    },
+    {
+      "item": "createdieselgenerators:wood_chip"
+    },
+    {
+      "item": "createdieselgenerators:wood_chip"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:stick",
+      "count": 4
+    }
+  ],
+  "mold": "createdieselgenerators:lines",
+  "type": "createdieselgenerators:compression_molding"
+}

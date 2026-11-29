@@ -1,0 +1,21 @@
+{
+  "key": {
+    "N": {
+      "tag": "c:nuggets/iron"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "S",
+    "N",
+    "S"
+  ],
+  "result": {
+    "id": "simulated:spring",
+    "count": 2
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "id": "minecraft:shears",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

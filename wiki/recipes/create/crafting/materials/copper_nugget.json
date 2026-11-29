@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:copper_nugget",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

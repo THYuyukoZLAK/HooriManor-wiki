@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:bamboo_planks"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:bamboo_stairs",
+    "count": 4
+  },
+  "group": "wooden_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

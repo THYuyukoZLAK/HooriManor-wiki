@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:jukeboxcart",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:minecart"
+    },
+    {
+      "item": "minecraft:jukebox"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

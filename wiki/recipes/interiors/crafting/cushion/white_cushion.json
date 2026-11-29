@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:white_cushion",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "item": "minecraft:white_wool"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

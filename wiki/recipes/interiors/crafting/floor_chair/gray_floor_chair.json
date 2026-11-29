@@ -1,0 +1,19 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:gray_floor_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "item": "minecraft:gray_wool"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

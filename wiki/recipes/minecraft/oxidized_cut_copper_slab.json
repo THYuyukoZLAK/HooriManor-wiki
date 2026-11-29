@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:oxidized_cut_copper"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:oxidized_cut_copper_slab",
+    "count": 6
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

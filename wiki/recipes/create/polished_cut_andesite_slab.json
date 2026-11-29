@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "create:polished_cut_andesite"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:polished_cut_andesite_slab",
+    "count": 6
+  },
+  "group": "polished_cut_andesite_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

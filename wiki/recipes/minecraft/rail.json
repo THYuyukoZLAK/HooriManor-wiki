@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "X X",
+    "X#X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:rail",
+    "count": 16
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

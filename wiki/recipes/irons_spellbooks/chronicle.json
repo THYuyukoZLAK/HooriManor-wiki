@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:chronicle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "irons_spellbooks:arcane_ingot"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

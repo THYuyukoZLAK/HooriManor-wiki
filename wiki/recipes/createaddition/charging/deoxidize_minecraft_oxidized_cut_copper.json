@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:oxidized_cut_copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:weathered_cut_copper"
+    }
+  ],
+  "energy": 4000,
+  "max_charge_rate": 200,
+  "type": "createaddition:charging"
+}

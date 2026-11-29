@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "create:sticker"
+    },
+    {
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:sticky_launcher"
+    }
+  ],
+  "type": "create:item_application"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:white_carpet"
+    }
+  },
+  "pattern": [
+    "CCS",
+    "CCS",
+    "CCS"
+  ],
+  "result": {
+    "id": "immersive_aircraft:sail",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

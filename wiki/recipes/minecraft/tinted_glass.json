@@ -1,0 +1,21 @@
+{
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "S": {
+      "tag": "c:gems/amethyst"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "result": {
+    "id": "minecraft:tinted_glass",
+    "count": 2
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

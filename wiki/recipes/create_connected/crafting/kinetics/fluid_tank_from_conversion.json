@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:fluid_tank",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:fluid_vessel"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

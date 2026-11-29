@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_slab",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:copycat_slab"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

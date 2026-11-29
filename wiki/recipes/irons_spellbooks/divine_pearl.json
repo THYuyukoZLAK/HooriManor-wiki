@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:divine_pearl",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:gems/amethyst"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

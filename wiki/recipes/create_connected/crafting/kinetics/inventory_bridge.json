@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:inventory_bridge",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:inventory_access_port"
+    },
+    {
+      "item": "create_connected:inventory_access_port"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

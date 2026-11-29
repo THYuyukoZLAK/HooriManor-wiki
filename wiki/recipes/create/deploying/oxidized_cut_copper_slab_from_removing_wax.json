@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:waxed_oxidized_cut_copper_slab"
+    },
+    {
+      "tag": "minecraft:axes"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:oxidized_cut_copper_slab"
+    }
+  ],
+  "keep_held_item": true,
+  "type": "create:deploying"
+}

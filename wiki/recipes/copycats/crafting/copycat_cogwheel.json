@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_cogwheel",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:zinc_ingot"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

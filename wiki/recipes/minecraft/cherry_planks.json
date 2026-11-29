@@ -1,0 +1,14 @@
+{
+  "group": "planks",
+  "category": "building",
+  "result": {
+    "id": "minecraft:cherry_planks",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:cherry_logs"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "fluids": "create:chocolate",
+      "components": {},
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "create:bar_of_chocolate"
+    }
+  ],
+  "mold": "createdieselgenerators:bar",
+  "type": "createdieselgenerators:casting"
+}

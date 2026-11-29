@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:oak_planks"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:oak_slab",
+    "count": 6
+  },
+  "group": "wooden_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

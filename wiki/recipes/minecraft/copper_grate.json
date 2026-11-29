@@ -1,0 +1,18 @@
+{
+  "key": {
+    "M": {
+      "item": "minecraft:copper_block"
+    }
+  },
+  "pattern": [
+    " M ",
+    "M M",
+    " M "
+  ],
+  "result": {
+    "id": "minecraft:copper_grate",
+    "count": 4
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

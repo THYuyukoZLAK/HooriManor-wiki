@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "create_things_and_misc:brass_bricks"
+  },
+  "result": {
+    "id": "create_things_and_misc:brass_brick_stairs",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

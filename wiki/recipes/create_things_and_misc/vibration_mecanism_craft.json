@@ -1,0 +1,71 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "create_things_and_misc:incomplete_vibration_mechanism"
+          },
+          {
+            "item": "create_things_and_misc:rose_quartz_sheet"
+          }
+        ],
+        {
+          "item": "minecraft:amethyst_shard"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_things_and_misc:incomplete_vibration_mechanism"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "create_things_and_misc:incomplete_vibration_mechanism"
+        },
+        {
+          "item": "create:cogwheel"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_things_and_misc:incomplete_vibration_mechanism"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "create_things_and_misc:incomplete_vibration_mechanism"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_things_and_misc:incomplete_vibration_mechanism"
+        }
+      ],
+      "type": "create:deploying"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:vibration_mechanism",
+      "chance": 100.0
+    }
+  ],
+  "loops": 5,
+  "ingredient": {
+    "item": "create_things_and_misc:rose_quartz_sheet"
+  },
+  "transitional_item": {
+    "id": "create_things_and_misc:incomplete_vibration_mechanism"
+  },
+  "type": "create:sequenced_assembly"
+}

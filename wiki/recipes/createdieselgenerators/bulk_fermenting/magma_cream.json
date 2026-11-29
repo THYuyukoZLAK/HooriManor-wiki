@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "type": "neoforge:components",
+      "fluids": "minecraft:lava",
+      "components": {},
+      "amount": 150
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:magma_cream"
+    },
+    {
+      "id": "minecraft:magma_cream",
+      "chance": 0.25
+    }
+  ],
+  "processing_time": 300,
+  "heat_requirement": "heated",
+  "type": "createdieselgenerators:bulk_fermenting"
+}

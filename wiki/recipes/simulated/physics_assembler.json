@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "N": {
+      "item": "minecraft:lever"
+    },
+    "R": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "pattern": [
+    "   ",
+    " N ",
+    "ARA"
+  ],
+  "result": {
+    "id": "simulated:physics_assembler",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

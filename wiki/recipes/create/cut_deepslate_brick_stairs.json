@@ -1,0 +1,19 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_deepslate_bricks"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_deepslate_brick_stairs",
+    "count": 4
+  },
+  "group": "cut_deepslate_brick_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

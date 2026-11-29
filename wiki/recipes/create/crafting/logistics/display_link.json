@@ -1,0 +1,20 @@
+{
+  "key": {
+    "C": {
+      "item": "create:transmitter"
+    },
+    "S": {
+      "item": "create:brass_casing"
+    }
+  },
+  "pattern": [
+    "C",
+    "S"
+  ],
+  "result": {
+    "id": "create:display_link",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

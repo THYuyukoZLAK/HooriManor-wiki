@@ -1,0 +1,24 @@
+{
+  "key": {
+    "b": {
+      "item": "create:brass_casing"
+    },
+    "c": {
+      "item": "create:clutch"
+    },
+    "s": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    " b ",
+    "scs",
+    " b "
+  ],
+  "result": {
+    "id": "create_connected:kinetic_bridge",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

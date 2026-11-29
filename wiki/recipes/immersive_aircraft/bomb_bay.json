@@ -1,0 +1,21 @@
+{
+  "key": {
+    "T": {
+      "item": "minecraft:tnt"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "ITI",
+    "I I",
+    "   "
+  ],
+  "result": {
+    "id": "immersive_aircraft:bomb_bay",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

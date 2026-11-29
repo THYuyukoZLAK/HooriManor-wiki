@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "railways:portable_fuel_interface",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:railway_casing"
+    },
+    {
+      "item": "create:chute"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "p": {
+      "item": "create:copycat_panel"
+    }
+  },
+  "pattern": [
+    "p",
+    "p"
+  ],
+  "result": {
+    "id": "copycats:copycat_slab",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

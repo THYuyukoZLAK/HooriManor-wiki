@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "create:purple_postbox",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/purple"
+    },
+    {
+      "tag": "create:postboxes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 1
+  },
+  "group": "iron_ingot",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

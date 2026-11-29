@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ingots/brass"
+  },
+  "result": {
+    "id": "create:brass_bars",
+    "count": 4
+  },
+  "type": "minecraft:stonecutting"
+}

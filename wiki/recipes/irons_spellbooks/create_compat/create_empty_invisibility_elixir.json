@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:invisibility_elixir"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "irons_spellbooks:invisibility_elixir",
+      "amount": 250
+    }
+  ],
+  "type": "create:emptying"
+}

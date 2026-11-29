@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    {
+      "item": "create_things_and_misc:crushed_magma"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:magma_cream"
+    }
+  ],
+  "type": "create:mixing"
+}

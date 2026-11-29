@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "W": {
+      "item": "minecraft:dark_oak_planks"
+    }
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "minecraft:dark_oak_fence_gate",
+    "count": 1
+  },
+  "group": "wooden_fence_gate",
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

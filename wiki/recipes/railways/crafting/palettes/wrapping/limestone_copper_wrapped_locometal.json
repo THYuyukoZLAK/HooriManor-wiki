@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "item": "railways:limestone_slashed_locometal"
+    },
+    "d": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "###",
+    "#d#",
+    "###"
+  ],
+  "result": {
+    "id": "railways:limestone_copper_wrapped_locometal",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

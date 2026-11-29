@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "interiors:purple_chair",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "interiors:chairs"
+    },
+    {
+      "tag": "c:dyes/purple"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "create:industrial_iron_block"
+    },
+    "I": {
+      "item": "create:shaft"
+    },
+    "_": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "#I_"
+  ],
+  "result": {
+    "id": "railways:small_buffer",
+    "count": 4
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

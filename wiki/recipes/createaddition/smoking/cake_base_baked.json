@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "createaddition:cake_base_baked",
+    "count": 1
+  },
+  "experience": 0.0,
+  "cookingtime": 100,
+  "category": "food",
+  "ingredient": {
+    "item": "createaddition:cake_base"
+  },
+  "type": "minecraft:smoking"
+}

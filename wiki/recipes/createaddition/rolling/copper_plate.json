@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:copper_wire",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

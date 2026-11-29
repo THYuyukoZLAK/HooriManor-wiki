@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "item": "railways:pine_green_slashed_locometal"
+    },
+    "d": {
+      "tag": "c:ingots/brass"
+    }
+  },
+  "pattern": [
+    "###",
+    "#d#",
+    "###"
+  ],
+  "result": {
+    "id": "railways:pine_green_brass_wrapped_locometal",
+    "count": 8
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

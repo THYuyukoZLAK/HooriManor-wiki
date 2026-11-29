@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "tag": "minecraft:wool"
+    },
+    "S": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    " S ",
+    " C ",
+    "SSS"
+  ],
+  "result": {
+    "id": "create:nozzle",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

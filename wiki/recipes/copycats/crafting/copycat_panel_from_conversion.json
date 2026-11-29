@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:copycat_panel",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "copycats:copycat_trapdoor"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_granite"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_granite_slab",
+    "count": 6
+  },
+  "group": "cut_granite_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

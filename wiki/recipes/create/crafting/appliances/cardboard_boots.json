@@ -1,0 +1,17 @@
+{
+  "key": {
+    "P": {
+      "item": "create:cardboard"
+    }
+  },
+  "pattern": [
+    "P P",
+    "P P"
+  ],
+  "result": {
+    "id": "create:cardboard_boots",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

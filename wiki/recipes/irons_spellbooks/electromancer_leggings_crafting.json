@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:electromancer_leggings",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "irons_spellbooks:wizard_base_leggings"
+    },
+    {
+      "item": "irons_spellbooks:lightning_rune"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

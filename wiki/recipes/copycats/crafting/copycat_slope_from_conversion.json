@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_slope",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "copycats:copycat_vertical_slope"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

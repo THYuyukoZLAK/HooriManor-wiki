@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:crimson_planks"
+    },
+    "X": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "result": {
+    "id": "minecraft:crimson_sign",
+    "count": 3
+  },
+  "group": "wooden_sign",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

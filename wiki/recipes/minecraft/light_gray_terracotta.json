@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:terracotta"
+    },
+    "X": {
+      "item": "minecraft:light_gray_dye"
+    }
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:light_gray_terracotta",
+    "count": 8
+  },
+  "group": "stained_terracotta",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

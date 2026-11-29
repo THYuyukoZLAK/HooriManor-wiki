@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:framed_glass_trapdoor",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_trapdoors"
+    },
+    {
+      "item": "create:framed_glass"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

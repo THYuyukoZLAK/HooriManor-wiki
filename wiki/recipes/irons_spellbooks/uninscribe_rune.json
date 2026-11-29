@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "irons_spellbooks:blank_rune",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "irons_spellbooks:inscribed_rune"
+    },
+    {
+      "item": "irons_spellbooks:shriving_stone"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

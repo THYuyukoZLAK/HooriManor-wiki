@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:straw"
+    }
+  ],
+  "type": "createaddition:rolling"
+}

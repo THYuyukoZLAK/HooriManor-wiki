@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:magenta_wool"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:magenta_carpet",
+    "count": 3
+  },
+  "group": "carpet",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

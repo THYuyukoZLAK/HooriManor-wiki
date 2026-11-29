@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "create:green_postbox",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/green"
+    },
+    {
+      "tag": "create:postboxes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

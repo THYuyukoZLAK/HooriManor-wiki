@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_fluid_pipe",
+    "count": 4
+  },
+  "ingredients": [
+    {
+      "item": "create:fluid_pipe"
+    },
+    {
+      "item": "create:fluid_pipe"
+    },
+    {
+      "item": "create:fluid_pipe"
+    },
+    {
+      "item": "create:fluid_pipe"
+    },
+    {
+      "item": "create:zinc_ingot"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

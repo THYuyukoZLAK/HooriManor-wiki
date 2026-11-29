@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/dripstone"
+  },
+  "result": {
+    "id": "create:polished_cut_dripstone_slab",
+    "count": 2
+  },
+  "type": "minecraft:stonecutting"
+}

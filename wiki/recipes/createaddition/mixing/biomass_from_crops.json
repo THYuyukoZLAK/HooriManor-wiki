@@ -1,0 +1,22 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:crops"
+    },
+    {
+      "tag": "c:crops"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:plantoil",
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:biomass"
+    }
+  ],
+  "heat_requirement": "heated",
+  "type": "create:mixing"
+}

@@ -1,0 +1,63 @@
+{
+  "sequence": [
+    {
+      "ingredients": [
+        [
+          {
+            "item": "railways:track_incomplete_acacia_wide"
+          },
+          {
+            "item": "railways:track_acacia"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_acacia_wide"
+        }
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_acacia_wide"
+        },
+        {
+          "item": "minecraft:acacia_slab"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_acacia_wide"
+        }
+      ],
+      "type": "create:deploying"
+    },
+    {
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_acacia_wide"
+        }
+      ],
+      "results": [
+        {
+          "id": "railways:track_incomplete_acacia_wide"
+        }
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "results": [
+    {
+      "id": "railways:track_acacia_wide"
+    }
+  ],
+  "ingredient": {
+    "item": "railways:track_acacia"
+  },
+  "transitional_item": {
+    "id": "railways:track_incomplete_acacia_wide"
+  },
+  "type": "create:sequenced_assembly"
+}

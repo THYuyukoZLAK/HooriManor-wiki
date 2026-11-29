@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:schematic_and_quill",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:empty_schematic"
+    },
+    {
+      "tag": "c:feathers"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

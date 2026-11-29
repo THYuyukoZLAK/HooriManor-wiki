@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:iron_rod",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}

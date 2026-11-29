@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "create:stone_types/veridium"
+  },
+  "result": {
+    "id": "create:veridium",
+    "count": 1
+  },
+  "type": "minecraft:stonecutting"
+}

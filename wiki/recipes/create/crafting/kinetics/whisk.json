@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "item": "create:andesite_alloy"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    " C ",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "create:whisk",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:copper_wire"
+    }
+  ],
+  "type": "createdieselgenerators:wire_cutting"
+}

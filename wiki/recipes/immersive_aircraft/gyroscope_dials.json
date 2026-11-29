@@ -1,0 +1,27 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:note_block"
+    },
+    "G": {
+      "item": "immersive_aircraft:gyroscope"
+    },
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "V": {
+      "item": "minecraft:lever"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "SGV",
+    "   "
+  ],
+  "result": {
+    "id": "immersive_aircraft:gyroscope_dials",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:sand_paper",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "tag": "c:sands/colorless"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

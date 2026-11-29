@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "offroad:small_tire",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:shaft"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

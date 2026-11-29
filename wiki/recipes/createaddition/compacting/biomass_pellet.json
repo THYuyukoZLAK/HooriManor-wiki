@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "createaddition:biomass"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:biomass_pellet"
+    },
+    {
+      "id": "minecraft:water",
+      "amount": 50
+    }
+  ],
+  "type": "create:compacting"
+}

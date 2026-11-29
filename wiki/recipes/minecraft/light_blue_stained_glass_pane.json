@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:light_blue_stained_glass"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:light_blue_stained_glass_pane",
+    "count": 16
+  },
+  "group": "stained_glass_pane",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

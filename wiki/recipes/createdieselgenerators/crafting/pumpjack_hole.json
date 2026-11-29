@@ -1,0 +1,24 @@
+{
+  "key": {
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "c": {
+      "item": "minecraft:chain"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "pattern": [
+    " P ",
+    "cCc",
+    " P "
+  ],
+  "result": {
+    "id": "createdieselgenerators:pumpjack_hole",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

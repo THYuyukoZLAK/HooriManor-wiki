@@ -1,0 +1,30 @@
+{
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "Z": {
+      "tag": "c:ingots/zinc"
+    },
+    "P": {
+      "item": "create:propeller"
+    },
+    "F": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "AZF",
+    "SPS",
+    "AZA"
+  ],
+  "result": {
+    "id": "createdieselgenerators:engine_turbocharger",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "tag": "c:ingots/zinc"
+  },
+  "result": {
+    "id": "copycats:copycat_byte_panel",
+    "count": 16
+  },
+  "type": "minecraft:stonecutting"
+}

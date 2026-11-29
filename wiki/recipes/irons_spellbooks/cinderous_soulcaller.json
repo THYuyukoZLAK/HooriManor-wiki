@@ -1,0 +1,24 @@
+{
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "C": {
+      "item": "irons_spellbooks:cinder_essence"
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    }
+  },
+  "pattern": [
+    "CNC",
+    "CEC",
+    "CNC"
+  ],
+  "result": {
+    "id": "irons_spellbooks:cinderous_soulcaller",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

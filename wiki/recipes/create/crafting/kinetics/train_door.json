@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:train_door",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_doors"
+    },
+    {
+      "item": "create:railway_casing"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "results": [
+    {
+      "id": "createdieselgenerators:sheet_metal_panel",
+      "count": 4
+    }
+  ],
+  "mold": "createdieselgenerators:lines",
+  "type": "createdieselgenerators:compression_molding"
+}

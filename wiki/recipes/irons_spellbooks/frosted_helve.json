@@ -1,0 +1,21 @@
+{
+  "key": {
+    "B": {
+      "item": "irons_spellbooks:frozen_bone"
+    },
+    "I": {
+      "item": "irons_spellbooks:arcane_ingot"
+    }
+  },
+  "pattern": [
+    " BI",
+    "BIB",
+    "IB "
+  ],
+  "result": {
+    "id": "irons_spellbooks:frosted_helve",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,27 @@
+{
+  "key": {
+    "C": {
+      "item": "create:cogwheel"
+    },
+    "L": {
+      "tag": "c:leathers"
+    },
+    "S": {
+      "tag": "c:plates/gold"
+    },
+    "W": {
+      "tag": "c:chests/wooden"
+    }
+  },
+  "pattern": [
+    " C ",
+    "SWS",
+    " L "
+  ],
+  "result": {
+    "id": "create:brown_toolbox",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

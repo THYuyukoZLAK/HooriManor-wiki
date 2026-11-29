@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_fence",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:copycat_fence"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

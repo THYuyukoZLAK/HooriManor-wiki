@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:nuggets/gold"
+    },
+    "X": {
+      "item": "minecraft:melon_slice"
+    }
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:glistering_melon_slice",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "key": {
+    "L": {
+      "tag": "c:leathers"
+    },
+    "A": {
+      "tag": "c:gems/amethyst"
+    }
+  },
+  "pattern": [
+    " L ",
+    "L L",
+    "AL "
+  ],
+  "result": {
+    "id": "irons_spellbooks:amethyst_resonance_charm",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

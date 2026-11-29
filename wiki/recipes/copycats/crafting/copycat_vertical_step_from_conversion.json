@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "copycats:copycat_vertical_step",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:copycat_step"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

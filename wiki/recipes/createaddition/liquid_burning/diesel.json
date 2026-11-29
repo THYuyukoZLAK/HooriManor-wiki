@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "tag": "c:diesel",
+      "amount": 1000
+    }
+  ],
+  "results": [],
+  "burn_time": 24000,
+  "type": "createaddition:liquid_burning"
+}

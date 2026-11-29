@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "create:orange_seat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/orange"
+    },
+    {
+      "tag": "create:seats"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

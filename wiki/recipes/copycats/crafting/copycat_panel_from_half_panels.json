@@ -1,0 +1,16 @@
+{
+  "key": {
+    "s": {
+      "item": "copycats:copycat_half_panel"
+    }
+  },
+  "pattern": [
+    "ss"
+  ],
+  "result": {
+    "id": "create:copycat_panel",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

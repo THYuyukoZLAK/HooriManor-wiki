@@ -1,0 +1,16 @@
+{
+  "template": {
+    "item": "irons_spellbooks:holy_rune"
+  },
+  "base": {
+    "tag": "irons_spellbooks:wizard_base_boots"
+  },
+  "addition": {
+    "item": "irons_spellbooks:arcane_essence"
+  },
+  "result": {
+    "id": "irons_spellbooks:priest_boots",
+    "count": 1
+  },
+  "type": "minecraft:smithing_transform"
+}

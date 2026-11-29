@@ -1,0 +1,29 @@
+{
+  "key": {
+    "C": {
+      "item": "createaddition:capacitor"
+    },
+    "K": {
+      "item": "minecraft:dried_kelp"
+    },
+    "P": {
+      "item": "create:mechanical_pump"
+    },
+    "S": {
+      "item": "createaddition:copper_spool"
+    }
+  },
+  "pattern": [
+    " K ",
+    "SPS",
+    " K ",
+    " C "
+  ],
+  "result": {
+    "id": "createaddition:electric_pump",
+    "count": 1
+  },
+  "category": "misc",
+  "accept_mirrored": true,
+  "type": "create:mechanical_crafting"
+}

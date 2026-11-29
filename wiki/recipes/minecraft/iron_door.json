@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:iron_door",
+    "count": 3
+  },
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

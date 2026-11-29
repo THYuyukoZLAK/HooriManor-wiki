@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "create:small_ochrum_bricks"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:small_ochrum_brick_slab",
+    "count": 6
+  },
+  "group": "small_ochrum_brick_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

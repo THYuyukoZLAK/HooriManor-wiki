@@ -1,0 +1,24 @@
+{
+  "key": {
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    },
+    "P": {
+      "item": "immersive_aircraft:propeller"
+    }
+  },
+  "pattern": [
+    " H ",
+    "HEP",
+    " H "
+  ],
+  "result": {
+    "id": "immersive_aircraft:biplane",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

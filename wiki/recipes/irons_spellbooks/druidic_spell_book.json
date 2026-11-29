@@ -1,0 +1,41 @@
+{
+  "key": {
+    "R": {
+      "item": "irons_spellbooks:rotten_spell_book"
+    },
+    "A": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "H": {
+      "item": "minecraft:honey_bottle"
+    },
+    "S": {
+      "item": "minecraft:spore_blossom"
+    },
+    "G": {
+      "item": "minecraft:glow_ink_sac"
+    },
+    "C": {
+      "item": "irons_spellbooks:magic_cloth"
+    }
+  },
+  "pattern": [
+    " SC",
+    "HRA",
+    "CG "
+  ],
+  "result": {
+    "id": "irons_spellbooks:druidic_spell_book",
+    "count": 1,
+    "components": {
+      "irons_spellbooks:spell_container": {
+        "mustEquip": true,
+        "data": [],
+        "maxSpells": 10,
+        "spellWheel": true
+      }
+    }
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

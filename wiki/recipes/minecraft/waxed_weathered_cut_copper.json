@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:waxed_weathered_copper"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:waxed_weathered_cut_copper",
+    "count": 4
+  },
+  "group": "waxed_weathered_cut_copper",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

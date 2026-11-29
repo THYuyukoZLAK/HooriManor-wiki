@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "tag": "c:honey",
+      "amount": 1000
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:honey_block"
+    }
+  ],
+  "type": "create:compacting"
+}

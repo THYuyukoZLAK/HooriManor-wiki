@@ -1,0 +1,19 @@
+{
+  "key": {
+    "X": {
+      "item": "create:polished_cut_tuff"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "id": "create:polished_cut_tuff_stairs",
+    "count": 4
+  },
+  "group": "polished_cut_tuff_stairs",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

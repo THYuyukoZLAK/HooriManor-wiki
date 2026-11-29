@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:parallel_gearbox",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create_connected:vertical_parallel_gearbox"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

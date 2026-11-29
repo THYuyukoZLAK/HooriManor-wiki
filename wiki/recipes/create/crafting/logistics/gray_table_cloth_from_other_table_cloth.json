@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "id": "create:gray_table_cloth",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/gray"
+    },
+    {
+      "tag": "create:dyed_table_cloths"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

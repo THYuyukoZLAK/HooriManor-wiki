@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:nuggets/brass"
+    }
+  },
+  "pattern": [
+    "AAA"
+  ],
+  "result": {
+    "id": "create:crafter_slot_cover",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

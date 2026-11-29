@@ -1,0 +1,27 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:bamboo_block"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    },
+    "P": {
+      "item": "immersive_aircraft:biplane"
+    }
+  },
+  "pattern": [
+    "PHP",
+    "BEB",
+    "BBB"
+  ],
+  "result": {
+    "id": "immersive_aircraft:bamboo_hopper",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

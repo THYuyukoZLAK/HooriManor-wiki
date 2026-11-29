@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "createaddition:connector",
+    "count": 3
+  },
+  "ingredients": [
+    {
+      "tag": "c:rods/copper"
+    },
+    {
+      "item": "create:andesite_alloy"
+    },
+    {
+      "tag": "c:slime_balls"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

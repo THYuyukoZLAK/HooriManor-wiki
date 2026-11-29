@@ -1,0 +1,23 @@
+{
+  "group": "chest_boat",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:mangrove_chest_boat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "base": {
+        "tag": "c:chests/wooden"
+      },
+      "subtracted": {
+        "tag": "c:chests/trapped"
+      },
+      "type": "neoforge:difference"
+    },
+    {
+      "item": "minecraft:mangrove_boat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

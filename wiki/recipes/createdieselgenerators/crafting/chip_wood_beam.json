@@ -1,0 +1,21 @@
+{
+  "key": {
+    "C": {
+      "item": "createdieselgenerators:wood_chip"
+    },
+    "B": {
+      "item": "createdieselgenerators:chip_wood_block"
+    }
+  },
+  "pattern": [
+    "C",
+    "B",
+    "C"
+  ],
+  "result": {
+    "id": "createdieselgenerators:chip_wood_beam",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

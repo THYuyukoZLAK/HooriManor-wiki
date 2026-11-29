@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "item": "create:weathered_copper_tiles"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:weathered_copper_tile_slab",
+    "count": 6
+  },
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

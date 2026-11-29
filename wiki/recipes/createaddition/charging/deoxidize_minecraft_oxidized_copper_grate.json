@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:oxidized_copper_grate"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:weathered_copper_grate"
+    }
+  ],
+  "energy": 4000,
+  "max_charge_rate": 200,
+  "type": "createaddition:charging"
+}

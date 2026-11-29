@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_things_and_misc:slime",
+      "amount": 100
+    }
+  ],
+  "type": "create:mixing"
+}

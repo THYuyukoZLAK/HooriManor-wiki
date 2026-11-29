@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create:blue_valve_handle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/blue"
+    },
+    {
+      "tag": "create:valve_handles"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

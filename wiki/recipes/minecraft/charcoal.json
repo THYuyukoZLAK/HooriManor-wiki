@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "minecraft:charcoal",
+    "count": 1
+  },
+  "experience": 0.15,
+  "cookingtime": 200,
+  "category": "misc",
+  "ingredient": {
+    "tag": "minecraft:logs_that_burn"
+  },
+  "type": "minecraft:smelting"
+}

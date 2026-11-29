@@ -1,0 +1,20 @@
+{
+  "key": {
+    "B": {
+      "item": "create:display_board"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    }
+  },
+  "pattern": [
+    "B",
+    "C"
+  ],
+  "result": {
+    "id": "create_connected:dashboard",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

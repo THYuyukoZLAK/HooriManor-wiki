@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "create_connected:linked_transmitter",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "create:redstone_link"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

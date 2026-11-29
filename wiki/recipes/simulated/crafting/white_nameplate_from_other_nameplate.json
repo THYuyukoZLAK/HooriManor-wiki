@@ -1,0 +1,17 @@
+{
+  "group": "simualted:nameplate_dyeing",
+  "category": "building",
+  "result": {
+    "id": "simulated:white_nameplate",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/white"
+    },
+    {
+      "tag": "simulated:nameplate_items"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:dark_oak_planks"
+    }
+  },
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:dark_oak_door",
+    "count": 3
+  },
+  "group": "wooden_door",
+  "category": "redstone",
+  "type": "minecraft:crafting_shaped"
+}

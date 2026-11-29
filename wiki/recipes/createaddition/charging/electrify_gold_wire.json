@@ -1,0 +1,15 @@
+{
+  "ingredients": [
+    {
+      "item": "createaddition:gold_wire"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_wire"
+    }
+  ],
+  "energy": 18000,
+  "max_charge_rate": 360,
+  "type": "createaddition:charging"
+}

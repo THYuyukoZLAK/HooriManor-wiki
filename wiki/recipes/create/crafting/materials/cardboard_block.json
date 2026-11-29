@@ -1,0 +1,17 @@
+{
+  "key": {
+    "C": {
+      "item": "create:cardboard"
+    }
+  },
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "result": {
+    "id": "create:cardboard_block",
+    "count": 1
+  },
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

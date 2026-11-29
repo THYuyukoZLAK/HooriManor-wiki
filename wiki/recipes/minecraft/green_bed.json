@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:green_wool"
+    },
+    "X": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "###",
+    "XXX"
+  ],
+  "result": {
+    "id": "minecraft:green_bed",
+    "count": 1
+  },
+  "group": "bed",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}

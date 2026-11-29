@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "create:cut_diorite"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "id": "create:cut_diorite_slab",
+    "count": 6
+  },
+  "group": "cut_diorite_slab",
+  "category": "building",
+  "type": "minecraft:crafting_shaped"
+}

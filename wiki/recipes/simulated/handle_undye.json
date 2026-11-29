@@ -1,0 +1,14 @@
+{
+  "group": "simulated:handle_variants",
+  "category": "misc",
+  "result": {
+    "id": "simulated:iron_handle",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "simulated:handle_variants"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

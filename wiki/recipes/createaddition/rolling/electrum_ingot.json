@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/electrum"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:electrum_rod",
+      "count": 2
+    }
+  ],
+  "type": "createaddition:rolling"
+}
